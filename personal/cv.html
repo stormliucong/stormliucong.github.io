@@ -1,530 +1,369 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <title>Cong Liu | Curriculum Vitae</title>
-
-    <link rel="stylesheet" type"text="" css"="" href="./css/print.css" media="print">
-    <link rel="stylesheet" type"text="" css"="" href="./css/cv.css" media="screen">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cong Liu, PhD | Curriculum Vitae</title>
+  <meta name="description" content="Curriculum vitae of Cong Liu, PhD, Assistant Professor of Pediatrics at Harvard Medical School and Boston Children's Hospital.">
+  <meta name="author" content="Cong Liu">
+  <link rel="icon" href="../assets/img/harvard-shield.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <style>
+    .cv-head { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: flex-end; padding: 44px 0 20px; border-bottom: 3px solid var(--crimson); }
+    .cv-head h1 { margin: 0 0 .15em; }
+    .cv-head .title { font-size: 1.1rem; color: var(--ink-soft); }
+    .cv-contact { font-size: .93rem; color: var(--ink-soft); line-height: 1.5; text-align: right; }
+    .cv-toc { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .9rem; padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .cv-toc a { text-decoration: none; font-weight: 600; }
+    .cv-section { padding: 26px 0 10px; }
+    .cv-section h2 { font-size: 1.05rem; text-transform: uppercase; letter-spacing: .12em; color: var(--bch-blue); border-bottom: 1px solid var(--line); padding-bottom: 6px; margin-bottom: 14px; }
+    .cv-section h3 { font-size: 1rem; color: var(--crimson); margin: 22px 0 8px; font-family: var(--sans); font-weight: 700; }
+    .entry { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 5px 0; }
+    .entry .when { color: var(--muted); font-size: .92rem; font-weight: 600; padding-top: 1px; }
+    .entry .detail { color: var(--ink-soft); font-size: .95rem; }
+    .cv-pubs { padding-left: 2.4em; margin: 0; }
+    .cv-pubs li { margin: 0 0 9px; padding-left: 4px; font-size: .96rem; }
+    .yr { margin: 16px 0 6px; font-family: var(--serif); font-weight: 700; color: var(--ink); font-size: 1rem; }
+    .cv-pubs .ptitle { color: var(--ink); }
+    .badge { display: inline-block; font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; padding: 0 6px; border-radius: 4px; background: var(--bch-blue-tint); color: var(--bch-blue-dark); vertical-align: 1px; }
+    .badge.senior { background: var(--crimson-tint); color: var(--crimson-dark); }
+    .cv-metrics { display: flex; flex-wrap: wrap; gap: 10px 22px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 18px; }
+    .cv-metrics .src { color: var(--muted); font-size: .88rem; }
+    .legend { font-size: .88rem; color: var(--muted); }
+    .print-btn { font: inherit; font-size: .88rem; font-weight: 600; color: var(--bch-blue); background: var(--paper); border: 1.5px solid var(--bch-blue); border-radius: 999px; padding: 4px 14px; cursor: pointer; }
+    .print-btn:hover { background: var(--bch-blue-tint); }
+    @media (max-width: 640px) { .entry { grid-template-columns: 1fr; gap: 0; } .cv-contact { text-align: left; } }
+    @media print {
+      body { font-size: 10.5pt; }
+      .cv-toc, .print-btn { display: none; }
+      .cv-section { break-inside: auto; padding-top: 12px; }
+      .entry { grid-template-columns: 120px 1fr; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
 </head>
 
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <a class="hms-lockup" href="https://hms.harvard.edu/" aria-label="Harvard Medical School">
+          <img src="../assets/img/harvard-shield.svg" alt="">
+          <span>Harvard<br>Medical School</span>
+        </a>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <a href="https://www.childrenshospital.org/" aria-label="Boston Children's Hospital">
+          <img class="bch-logo" src="../assets/img/bch-logo.svg" alt="Boston Children's Hospital">
+        </a>
+      </div>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../index.html">Lab</a>
+        <a href="index.html">About Me</a>
+        <a href="cv.html" aria-current="page">CV</a>
+        <a href="academic_life.html">Academic Life</a>
+        <a href="ai_manifesto.html">AI Manifesto</a>
+      </nav>
+    </div>
+  </header>
 
+  <main class="container narrow">
+    <div class="cv-head">
+      <div>
+        <h1>Cong Liu, Ph.D.</h1>
+        <div class="title">Assistant Professor of Pediatrics, Harvard Medical School<br>Division of Genetics and Genomics, Boston Children&rsquo;s Hospital</div>
+      </div>
+      <div class="cv-contact">
+        Harvard Institutes of Medicine, Room 907<br>
+        4 Blackfan Circle, Boston, MA 02115<br>
+        ORCID <a href="https://orcid.org/0000-0001-6024-3037">0000-0001-6024-3037</a><br>
+        <button class="print-btn" type="button" onclick="window.print()">Print / PDF</button>
+      </div>
+    </div>
+    <nav class="cv-toc" aria-label="CV sections"><a href="#appointments">Academic Appointments</a> <a href="#education">Education</a> <a href="#grants">Grant Support</a> <a href="#service">Professional Service</a> <a href="#teaching">Teaching</a> <a href="#mentoring">Mentoring</a> <a href="#talks">Invited Talks &amp; Presentations</a> <a href="#publications">Publications</a></nav>
 
-<body data-gr-c-s-loaded="true">
-    <div class="main">
-        <span class="print-button">
-            <input type="button" onclick="window.print()" value="print">
-        </span>
-        <!-- <div class="title" style="text-align:left">
-            Date of preparation: <input type=date id=e>
-        </div> -->
-        <div class="title">
-            <h1>Cong Liu, Ph.D.</h1>
-            Department of Biomedical Informatics, <br>
-            Columbia University<br>
-            622 West 168th St. PH20/403<br>
-            New York, NY 10032<br>
-            cl3720ATcolumbiaDOTedu<br>
-        </div>
+      <section class="cv-section" id="appointments">
+        <h2>Academic Appointments</h2>
+          <div class="entry"><div class="when">2025&ndash;present</div><div><div class="what"><b>Assistant Professor of Pediatrics</b>, Harvard Medical School, Boston, MA</div><div class="detail">Division of Genetics and Genomics, Boston Children&rsquo;s Hospital</div></div></div>
+          <div class="entry"><div class="when">2019&ndash;2024</div><div><div class="what"><b>Associate Research Scientist</b>, Department of Biomedical Informatics, Columbia University, New York, NY</div></div></div>
+      </section>
 
+      <section class="cv-section" id="education">
+        <h2>Education</h2>
+          <div class="entry"><div class="when">2017</div><div><div class="what"><b>Ph.D. in Bioinformatics</b>, University of Illinois Chicago, Chicago, IL</div><div class="detail"><em>Thesis: Investigation of Feature Selection Methods in High-Throughput Omics Data Analysis</em> (advisor: Dr. Hui Lu)</div></div></div>
+          <div class="entry"><div class="when">2015</div><div><div class="what"><b>M.S. in Mathematics</b>, University of Illinois Chicago, Chicago, IL</div></div></div>
+          <div class="entry"><div class="when">2011</div><div><div class="what"><b>B.S. in Biological Science</b>, Fudan University, Shanghai, China</div></div></div>
+      </section>
 
-        <h2>ACADEMIC APPOINTMENTS</h2>
-        <hr>
+      <section class="cv-section" id="training">
+        <h2>Postdoctoral Training</h2>
+          <div class="entry"><div class="when">2018&ndash;2019</div><div><div class="what"><b>Postdoctoral Research Scientist</b>, Biomedical Informatics, Columbia University, New York, NY</div></div></div>
+      </section>
 
-        <div class="section">
-            <p>
-                <b>Columbia University</b>, Department of Biomedical Informatics, New York, NY, 2019-present<br> 
-                Associate Research Scientist
-            </p>
+      <section class="cv-section" id="leadership">
+        <h2>Research Leadership</h2>
+          <div class="entry"><div class="when">2025&ndash;present</div><div><div class="what"><b>Principal Investigator</b>, <a href="../index.html">CliGenAILab</a> (Clinical Genetics &amp; AI Lab), Boston Children&rsquo;s Hospital</div></div></div>
+      </section>
 
-        </div>
+      <section class="cv-section" id="grants">
+        <h2>Grant Support</h2>
+        <h3>Current</h3>
+          <div class="entry"><div class="when">07/2022&ndash;06/2027</div><div><div class="what"><b>R01HG012655</b> &mdash; RESCUE: Rare Disease Detection and Escalation Support via a Learning Health System</div><div class="detail">Role: <b>PI</b> &middot; NHGRI &middot; Active</div></div></div>
+          <div class="entry"><div class="when">2025&ndash;present</div><div><div class="what"><b>NIH OT2</b> &mdash; Award to the Children&rsquo;s Hospital of Philadelphia (CHOP)</div><div class="detail">Role: Co-Investigator &middot; NIH &middot; Active</div></div></div>
+        <h3>Completed</h3>
+          <div class="entry"><div class="when">07/2020&ndash;04/2025</div><div><div class="what"><b>U01HG008680</b> &mdash; EHR-based Genomic Risk Assessment and Management for Diverse Populations</div><div class="detail">Role: Scientist (PD/PI: Weng, Chung, Hripcsak, Kiryluk) &middot; NHGRI &middot; Completed</div></div></div>
+          <div class="entry"><div class="when">09/2018&ndash;05/2023</div><div><div class="what"><b>R01LM012895</b> &mdash; Deep Phenotyping in EHR for Genomic Medicine</div><div class="detail">Role: Scientist (PD/PI: Weng, Wang) &middot; NHGRI/NLM &middot; Completed</div></div></div>
+          <div class="entry"><div class="when">10/2020&ndash;10/2021</div><div><div class="what"><b>PTC CU21-0036</b> &mdash; AADC Deficiency Retrospective Screening</div><div class="detail">Role: Scientist (PD/PI: Chung) &middot; PTC Therapeutics &middot; Completed</div></div></div>
+      </section>
 
-        <h2>EDUCATION</h2>
-        <hr>
+      <section class="cv-section" id="awards">
+        <h2>Honors &amp; Awards</h2>
+          <div class="entry"><div class="when">2023</div><div><div class="what">Faculty Award &ndash; Clinical Program Award, Department of Pediatrics, Columbia University</div></div></div>
+      </section>
 
-        <div class="section">
+      <section class="cv-section" id="service">
+        <h2>Professional Service</h2>
+          <div class="entry"><div class="when">Memberships</div><div><div class="what">American Medical Informatics Association (2018&ndash;present); American Society of Human Genetics (2014&ndash;present); Institute of Electrical and Electronics Engineers (2016&ndash;2017)</div></div></div>
+          <div class="entry"><div class="when">Editorial</div><div><div class="what">Guest Editor, <em>Frontiers in Genetics</em> (2022)</div></div></div>
+          <div class="entry"><div class="when">Reviewer</div><div><div class="what"><em>Journal of Biomedical Informatics</em>; <em>Journal of the American Medical Informatics Association</em>; <em>American Journal of Human Genetics</em>; <em>Genetics in Medicine</em>; <em>Frontiers in Genetics</em>; <em>Human Genetics and Genomics Advances</em>; <em>American Journal of Translational Research</em>; <em>Journal of Medical Internet Research</em>; <em>BMC Medical Informatics and Decision Making</em>; <em>Trends in Artificial Intelligence</em>; <em>International Journal of Epidemiology</em>; and others</div></div></div>
+          <div class="entry"><div class="when">Session chair</div><div><div class="what">International Conference on Intelligent Biology and Medicine (ICIBM), 2021</div></div></div>
+          <div class="entry"><div class="when">Consulting</div><div><div class="what">Scientific Advisor, EPN, Inc., Shanghai, China, 2016&ndash;2017</div></div></div>
+      </section>
 
-            <p>
-                <b>University of Illinois</b>, Chicago, IL, 2011-2017<br>
-                Ph.D. in Bioinformatics, 2017 <br>
-                <em>Thesis: Investigation of Feature Selection Methods in High-Throughput Omics Data Analysis (advisor: Dr.
-                Hui Lu)</em>
-            </p>
+      <section class="cv-section" id="teaching">
+        <h2>Teaching</h2>
+          <div class="entry"><div class="when">2026</div><div><div class="what">Lecturer, CHIP Faculty Didactic Lecture Series (AI agents), Computational Health Informatics Program, Boston Children&rsquo;s Hospital</div></div></div>
+          <div class="entry"><div class="when">2022</div><div><div class="what">Guest Lecturer, Biomedical Informatics Colloquium, CityTech, CUNY</div></div></div>
+          <div class="entry"><div class="when">2019&ndash;2022</div><div><div class="what">Guest Lecturer, Symbolic Methods (G4003), Columbia University (Fall 2019, Spring 2020, Fall 2021, Fall 2022)</div></div></div>
+          <div class="entry"><div class="when">2011&ndash;2014</div><div><div class="what">Teaching Assistant, Introduction to Bioinformatics (BIOE480), University of Illinois Chicago</div></div></div>
+          <div class="entry"><div class="when">2013&ndash;2016</div><div><div class="what">Guest Lecturer &amp; Teaching Assistant, Data Mining in Bioinformatics (BIOE594), University of Illinois Chicago</div></div></div>
+          <div class="entry"><div class="when">2015&ndash;2017</div><div><div class="what">Teaching Assistant, Biodatabase (BIOE594), University of Illinois Chicago</div></div></div>
+      </section>
 
+      <section class="cv-section" id="mentoring">
+        <h2>Mentoring</h2>
+          <div class="entry"><div class="when">Postdoctoral</div><div><div class="what">Kamalakkannan &ldquo;Ravi&rdquo; Ravi, PhD &mdash; Postdoctoral Research Fellow (2026&ndash;present)</div></div></div>
+          <div class="entry"><div class="when">Research staff</div><div><div class="what">Mengshu &ldquo;Adelina&rdquo; Nie, MS &mdash; Research Data Scientist (2025&ndash;present)<br>Sanjana Gorlla &mdash; Research Data Analyst (2026&ndash;present)<br>Jose Francisco &ldquo;Paco&rdquo; Borromeo &mdash; Research Assistant (2026)</div></div></div>
+          <div class="entry"><div class="when">Interns</div><div><div class="what">Adam Afyouni &mdash; Research Intern (2026&ndash;present)<br>Yudan Zhang, Sy Hwang &mdash; CHIP Summer Research Interns (2026)<br>Tanay Arora, Sowmya Sankaran &mdash; RSI Summer Research Interns (2026)</div></div></div>
+          <div class="entry"><div class="when">Alumni</div><div><div class="what">Junyoung &ldquo;Jun&rdquo; Kim, MS &mdash; Research Data Scientist; now PhD student, UTHealth Houston DBMI<br>Youssef Mokssit &mdash; Software Engineer<br>Jordan Jomsky, MS &mdash; now PhD student, USC<br>Xinyi Zhao, MS &mdash; now Data Scientist, Apple<br>Ryu Sonoda, MS &mdash; now Data Scientist, EY</div></div></div>
+      </section>
 
-            <p>
-                <b>University of Illinois</b>, Chicago, IL, 2011-2015<br>
-                M.S. in Mathematics, 2015
-            </p>
+      <section class="cv-section" id="talks">
+        <h2>Invited Talks &amp; Presentations</h2>
+          <div class="entry"><div class="when">Oct 2026</div><div><div class="what"><b>American Society of Human Genetics (ASHG) 2026 Annual Meeting</b></div><div class="detail">Poster presentation, Montr&eacute;al, QC, Canada</div></div></div>
+          <div class="entry"><div class="when">May 2026</div><div><div class="what"><b>AMIA 2026 Amplify Informatics Summit</b></div><div class="detail">Podium presentation, Denver, CO</div></div></div>
+          <div class="entry"><div class="when">Mar 2026</div><div><div class="what"><b>CHIP Faculty Didactic Lecture Series, Boston Children&rsquo;s Hospital</b></div><div class="detail">Invited lecture on AI agents, Boston, MA</div></div></div>
+          <div class="entry"><div class="when">Feb 2026</div><div><div class="what"><b>AMIA Genomics &amp; Translational Bioinformatics (GEN/TBI) Working Group</b></div><div class="detail">Invited talk</div></div></div>
+          <div class="entry"><div class="when">Feb 2025</div><div><div class="what"><b>NHGRI AGMR Annual Grantee Meeting</b></div><div class="detail">Oral presentation</div></div></div>
+          <div class="entry"><div class="when">Jan 2025</div><div><div class="what"><b>Children&rsquo;s Hospital of Philadelphia (CHOP)</b></div><div class="detail">Invited talk, Philadelphia, PA</div></div></div>
+          <div class="entry"><div class="when">Mar 2023</div><div><div class="what"><b>AMIA Informatics Summit</b></div><div class="detail">Panel presentation, Virtual</div></div></div>
+          <div class="entry"><div class="when">Mar 2023</div><div><div class="what"><b>NHGRI AGMR Annual Grantee Meeting</b></div><div class="detail">Oral presentation, Virtual</div></div></div>
+          <div class="entry"><div class="when">May 2022</div><div><div class="what"><b>Columbia DBMI Special Seminar</b></div><div class="detail">Oral presentation, Virtual</div></div></div>
+          <div class="entry"><div class="when">Oct 2021</div><div><div class="what"><b>American Society of Human Genetics Annual Meeting</b></div><div class="detail">Poster presentation, Virtual</div></div></div>
+          <div class="entry"><div class="when">Oct 2021</div><div><div class="what"><b>International Medical Informatics Association, MedInfo</b></div><div class="detail">Oral presentation, Virtual</div></div></div>
+          <div class="entry"><div class="when">Oct 2020</div><div><div class="what"><b>COVID-19 Virtual Symposium</b></div><div class="detail">Oral presentation, Virtual</div></div></div>
+          <div class="entry"><div class="when">Feb 2020</div><div><div class="what"><b>eMERGE Network Steering Committee Meeting</b></div><div class="detail">Oral presentation, Bethesda, MD</div></div></div>
+          <div class="entry"><div class="when">Oct 2019</div><div><div class="what"><b>American Society of Human Genetics Annual Meeting</b></div><div class="detail">Poster presentation, Houston, TX</div></div></div>
+          <div class="entry"><div class="when">Sep 2019</div><div><div class="what"><b>OHDSI Annual Symposium</b></div><div class="detail">Cohort definition workshop, North Bethesda, MD</div></div></div>
+          <div class="entry"><div class="when">Nov 2018</div><div><div class="what"><b>AMIA Annual Symposium</b></div><div class="detail">Oral presentations (2), San Francisco, CA</div></div></div>
+          <div class="entry"><div class="when">Oct 2018</div><div><div class="what"><b>OHDSI Annual Symposium</b></div><div class="detail">Software demonstration, North Bethesda, MD</div></div></div>
+          <div class="entry"><div class="when">Mar 2018</div><div><div class="what"><b>Data Science Day at Columbia</b></div><div class="detail">Software demonstration, New York, NY</div></div></div>
+          <div class="entry"><div class="when">Dec 2017</div><div><div class="what"><b>Department of Biomedical Informatics, Columbia University</b></div><div class="detail">Seminar talk, New York, NY</div></div></div>
+          <div class="entry"><div class="when">Oct 2017</div><div><div class="what"><b>Department of Systems Biology, Columbia University</b></div><div class="detail">Seminar talk, New York, NY</div></div></div>
+          <div class="entry"><div class="when">Oct 2017</div><div><div class="what"><b>Oncology Biotherapeutic Discovery, Pfizer</b></div><div class="detail">Invited talk, Pearl River, NY</div></div></div>
+          <div class="entry"><div class="when">Oct 2017</div><div><div class="what"><b>Department of Computer Science, Hunter College, CUNY</b></div><div class="detail">Seminar talk, New York, NY</div></div></div>
+          <div class="entry"><div class="when">Nov 2016</div><div><div class="what"><b>IEEE International Conference on Bioinformatics and Biomedicine (BIBM)</b></div><div class="detail">Oral presentation, Shenzhen, China</div></div></div>
+          <div class="entry"><div class="when">Oct 2016</div><div><div class="what"><b>International Conference on Genome Informatics</b></div><div class="detail">Oral presentation, Shanghai, China</div></div></div>
+          <div class="entry"><div class="when">Oct 2014</div><div><div class="what"><b>American Society of Human Genetics Annual Meeting</b></div><div class="detail">Poster presentation, San Diego, CA</div></div></div>
+      </section>
 
-            <p>
-                <b>Fudan University</b>, Shanghai, China, 2007-2011<br>
-                B.S. in Biological Science, 2011
-            </p>
-        </div>
+      <section class="cv-section" id="trainee-talks">
+        <h2>Trainee Presentations</h2>
+          <div class="entry"><div class="when">Oct 2026</div><div><div class="what"><b>Kamalakkannan Ravi (postdoc)</b></div><div class="detail">Selected flash-talk presenter, MidAtlantic Bioinformatics Conference (MABC) 2026, Philadelphia, PA</div></div></div>
+          <div class="entry"><div class="when">Oct 2026</div><div><div class="what"><b>Mengshu &ldquo;Adelina&rdquo; Nie (staff)</b></div><div class="detail">ASHG 2026 Annual Meeting, Montr&eacute;al, QC, Canada</div></div></div>
+          <div class="entry"><div class="when">Sep 2026</div><div><div class="what"><b>Kamalakkannan Ravi (postdoc)</b></div><div class="detail">HMPA Postdoc Spotlight Blitz 2026</div></div></div>
+          <div class="entry"><div class="when">Aug 2026</div><div><div class="what"><b>Kamalakkannan Ravi (postdoc)</b></div><div class="detail">Selected for BCH Folkman Oral Presentations 2026</div></div></div>
+          <div class="entry"><div class="when">Aug 2026</div><div><div class="what"><b>Tanay Arora &amp; Sowmya Sankaran (interns)</b></div><div class="detail">RSI Symposium 2026</div></div></div>
+          <div class="entry"><div class="when">May 2026</div><div><div class="what"><b>Junyoung Kim (staff)</b></div><div class="detail">Podium presentation, AMIA 2026 Amplify Informatics Summit, Denver, CO</div></div></div>
+          <div class="entry"><div class="when">Nov 2025</div><div><div class="what"><b>Youssef Mokssit, Junyoung Kim &amp; Adelina Nie (staff)</b></div><div class="detail">MidAtlantic Bioinformatics Conference 2025</div></div></div>
+      </section>
 
-        <h2>TRAINING</h2>
-        <hr>
-        <div class="section">
-            <p>
-                <b>Columbia University</b>, New York, NY<br>
-                Postdoc Research Scientist, Biomedical Informatics, 2018-2019<br>
-            </p>
-        </div>
-
-        <h2>PROFESSIONAL ORGANIZATIONS AND SOCIETIES</h2>
-        <hr>
-
-        <div class="section">
-
-            <p> <em>Memberships and Positions: </em>
-                American Medical Informatics Association (2018-present);
-                American Society of Human Genetics (2014-present);
-                Institute of Electrical and Electronics Engineers (2016-2017);
-            </p>
-            <p> <em>Journal Editor: </em>
-                Frontier in Genetics: Guest Editor
-            </p>
-            <p> <em>Journal Reviewer (selected):</em>
-                Journal of Biomedical Informatics,
-                Journal of the American Medical Informatics Association,
-                American Journal of Human Genetics,
-                Genetics in Medicine,
-                Frontiers in Genetics,
-                Human Genetics and Genomics Advances,
-                American Journal of Translational Research,
-                Journal of Medical Internet Research,
-                BMC Medical Informatics and Decision Making,
-                Trends in Artificial Intelligence,
-                International Journal of Epidemiology, etc.
-            </p>
-            <p>
-                <em>Guest Editor:</em> Frontiers in Genetics, 2022
-            </p>
-            <p>
-                <em>Session Chair</em>:
-                International Conference on Intelligent Biology and Medicine 2021
-            </p>
-            <p>
-                <em>Consultative</em>:
-                Scientific advisor at EPN, Inc., Shanghai, China, 2016-2017
-            </p>
-        </div>
-
-        <h2>GRANT SUPPORT</h2>
-        <hr>
-
-        <div class="section">
-            <p>
-                <b>R01HG012655</b> <br>
-                RESCUE: Rare Disease Detection and Escalation Support via a Learning Health System <br>
-                Status of Support: Active<br>
-                Role: PI<br>
-                Source of Support: NHGRI<br>
-                07/01/2022 - 06/30/2027<br>
-            </p>
-            <p>
-                <b>U01HG008680</b> <br>
-                EHR-based Genomic Risk Assessment and Management for Diverse Populations <br>
-                Status of Support: Active<br>
-                Role: Scientist<br>
-                PD/PI: Weng, Chung, Hripcsak, Kiryluk<br>
-                Source of Support: NHGRI<br>
-                7/1/2020 - 4/30/2025<br>
-            </p>
-            <p>
-                <b>R01LM012895</b> <br>
-                Deep Phenotyping in EHR for Genomic Medicine <br>
-                Status of Support: Active<br>
-                Role: Scientist<br>
-                PD/PI: Weng, Wang<br>
-                Source of Support: NHGRI/NLM<br>
-                09/17/2018 - 05/31/2023<br>
-            </p>
-            <p>
-                <b>PTC CU21-0036</b> <br>
-                AADC deficiency project AADC retrospective screening <br>
-                Status of Support: Past<br>
-                Role: Scientist<br>
-                PD/PI: Chung<br>
-                Source of Support: PTC<br>
-                10/17/2020 - 10/16/2021<br>
-            </p>
-        </div>
-        
-        <h2>AWARDS</h2>
-        <hr>
-        <div class="section">
-            <p>
-                Faculty Award-Clinical Program award. Department of Pediatrics, Columbia University 2023
-            </p>
-        </div>
-
-        <h2>EDUCATIONAL CONTRIBUTIONS</h2>
-        <hr>
-
-        <div class="section">
-            <p>
-                Guest Lecturer, Biomedical Informatics Colloquium class
-                CityTech CUNY, Summer 2022
-            </p>
-            <p>
-                Guest Lecturer, Symbolic Methods (G4003),
-                Columbia University, Fall 2019, Spring 2020, Fall 2021 & Fall 2022
-            </p>
-            <p>
-                Teaching Assistant, Introduction to Bioinformatics (BIOE480),
-                University of Illinois, Fall 2011, Fall 2012, Fall 2013 & Fall 2014
-            </p>
-            <p>
-                Guest Lecture and Teaching Assistant, Data mining in Bioinformatics (BIOE594),
-                University of Illinois, Spring 2013, Spring 2014, Spring 2015 & Spring 2016
-            </p>
-            <p>
-                Teaching Assistant, Biodatabase (BIOE594),
-                University of Illinois, Fall 2015, Fall 2016, Spring 2017, Fall 2017 & Spring 2015
-            </p>
-        </div>
-
-        <h2>PUBLICATIONS</h2>
-        <p class="hide_for_print" style="font-size: 0.8em; margin-left: 20px;">
-            <span class="author_icon" style="float: none; margin-left: 0px; font-size: 10px;">F</span> Co-First
-            author publication
-            <span class="author_icon" style="float: none; margin-left: 0px; font-size: 10px;">B</span> Book
-            publication
-            <span class="author_icon" style="float: none; margin-left: 0px; font-size: 10px;">C</span> Conference
-            publication
+      <section class="cv-section" id="publications">
+        <h2>Publications (89)</h2>
+        <p class="cv-metrics">
+          <span><b>2,771</b> citations</span><span>h-index <b>30</b></span><span>i10-index <b>57</b></span>
+          <span class="src">Google Scholar, Nov 2026 &middot; <a href="https://scholar.google.com/citations?user=0Vuoat4AAAAJ&amp;hl=en">profile</a></span>
         </p>
-        <hr>
-        <div class="section">
-            <p> Linder, J. E., ..., <strong>Liu, C.</strong>, ..., & Lange, C. (2023). 
-                Returning integrated genomic risk and clinical recommendations: The eMERGE study. Genetics in Medicine, 25(4), 100006.
-            </p>
-            <p>
-                Namjou, B., ..., <strong>Liu, C.</strong>, ..., & eMERGE Network, T. (2022). 
-                Multiancestral polygenic risk score for pediatric asthma. Journal of Allergy and Clinical Immunology, 150(5), 1086-1096.
-            </p>
-            <p>    
-                Sherafati, ..., <strong>Liu, C.</strong>, ..., & & Kullo, I. J. (2022). Pathogenic variants in
-                arteriopathy genes detected in a targeted sequencing study: Penetrance and 1-year outcomes after return
-                of results. Genetics in Medicine.
-            </p>
-            <p>
-                <strong>Liu, C.</strong> Ta, C. N., Havrilla, J. M., Nestor, J. G., Spotnitz, M. E., Geneslaw, A. S.,
-                ... & Weng, C. (2022). OARD: Open annotations for rare diseases and their phenotypes based on real-world
-                data. The American Journal of Human Genetics.
+        <p class="legend"><span class="badge">First author</span> <span class="badge">Co-first author</span> <span class="badge senior">Senior author</span> &nbsp;&hellip; indicates additional authors omitted.</p>
+        <h3>Peer-Reviewed Journal Articles &amp; Proceedings</h3>
+        <div class="yr">2026</div>
+        <ol class="cv-pubs" reversed start="78">
+          <li>Mokssit Y, Ravi K, Nie M, Kim J, <strong>Liu C</strong>. <span class="ptitle">FHIR-AgentEval: a modular sandbox for benchmarking clinical LLM agents with memory-augmented configurations.</span> <em>npj Digital Medicine</em>, 2026. <a href="https://doi.org/10.1038/s41746-026-03348-0">doi:10.1038/s41746-026-03348-0</a> <span class="badge senior">Senior author</span></li>
+          <li>Miller E, Henricks E, Perez E, Boyd B, Denton JJ, Head M, Hoell C, … <span class="ptitle">Patient and provider experiences with genomic risk result return: case-based insights from eMERGE IV.</span> <em>Genetics in Medicine Open</em>, 104506, 2026. </li>
+          <li>Morse JL, He M, Bangash H, Chung WK, Cortopassi J, Forman S, … <span class="ptitle">Using a translational data platform to create clinical-grade genome-informed risk assessments.</span> <em>JAMIA Open</em> 9(4), ooag118, 2026. </li>
+          <li>Zhang Y, Ahsan MU, Wang P, Lin X, Campbell IM, <strong>Liu C</strong>, Chung WK, … <span class="ptitle">RankVar: machine learning-based variant ranking and reinterpretation for rare genetic diseases.</span> <em>Genome Medicine</em>, 2026. </li>
+          <li>Xian S, Smoller JW, Luo Y, Walunas TL, <strong>Liu C</strong>, Khan A, Weng C, Kullo IJ, … <span class="ptitle">Unsupervised characterization of 100,272 EHR patients identifies high-risk groups and comorbidities linked to premature aging.</span> <em>npj Digital Medicine</em>, 2026. </li>
+          <li>Nguyen QM, Chen F, <strong>Liu C</strong>, Campbell IM, Zhang G, Wu D, Szigety KM, … <span class="ptitle">Interpretable fine-tuned large language models facilitate making genetic test decisions for rare diseases.</span> <em>npj Digital Medicine</em>, 2026. </li>
+          <li>Lawson LP, Prows CA, Cortopassi J, Davis KW, Head M, Martin LJ, … <span class="ptitle">Return of genome-informed risk-assessment results for common conditions to 23,840 adults and children: an eMERGE network study.</span> <em>The American Journal of Human Genetics</em> 113(4), 678–691, 2026. </li>
+        </ol>
+        <div class="yr">2025</div>
+        <ol class="cv-pubs" reversed start="71">
+          <li>Nie M, Yao Y, Kim J, <strong>Liu C</strong>. <span class="ptitle">PRICE: a personalized recursive intelligent cost effectiveness analysis framework for rare disease diagnosis.</span> <em>BMC Medical Informatics and Decision Making</em> 25(1), 452, 2025. <a href="https://doi.org/10.1186/s12911-025-03277-0">doi</a> <span class="badge senior">Senior author</span></li>
+          <li><strong>Liu C</strong>, Crew KD, Morse J, Linder JE, Antoniou AC, Carver T, Cortopassi J, … <span class="ptitle">Implementing integrated genomic risk assessments for breast cancer: lessons learned from the Electronic Medical Records and Genomics study.</span> <em>JAMIA Open</em> 8(5), ooaf113, 2025. <a href="https://doi.org/10.1093/jamiaopen/ooaf113">doi</a> <span class="badge">First author</span></li>
+          <li><strong>Liu C</strong>, Ta CN, DiMaria ES, Shelton RC, Natarajan K, Sengupta S, … <span class="ptitle">Achieving a rapid and continuous learning health system requires socio-technical harmonization of research and operational IT.</span> <em>npj Health Systems</em> 2(1), 30, 2025. <a href="https://doi.org/10.1038/s44401-025-00031-6">doi</a> <span class="badge">First author</span></li>
+        </ol>
+        <div class="yr">2024</div>
+        <ol class="cv-pubs" reversed start="68">
+          <li>Chen F, Ahimaz P, Nguyen QM, Lewis R, Chung WK, Ta CN, Szigety KM, … <span class="ptitle">Phenotype driven molecular genetic test recommendation for diagnosing pediatric rare disorders.</span> <em>npj Digital Medicine</em> 7(1), 333, 2024. </li>
+          <li>Kim J, Wang K, Weng C, <strong>Liu C</strong>. <span class="ptitle">Assessing the utility of large language models for phenotype-driven gene prioritization in the diagnosis of rare genetic disease.</span> <em>The American Journal of Human Genetics</em> 111(10), 2190–2202, 2024. <a href="https://doi.org/10.1016/j.ajhg.2024.08.010">doi</a> <span class="badge senior">Senior author</span></li>
+          <li>Wang A, <strong>Liu C</strong>, Yang J, Weng C. <span class="ptitle">Fine-tuning large language models for rare disease concept normalization.</span> <em>Journal of the American Medical Informatics Association</em> 31(9), 2076–2083, 2024. </li>
+          <li>Schiffer-Kane K, <strong>Liu C</strong>, Callahan TJ, Ta C, Nestor JG, Weng C. <span class="ptitle">Converting OMOP CDM to phenopackets: a model alignment and patient data representation evaluation.</span> <em>Journal of Biomedical Informatics</em> 155, 104659, 2024. </li>
+          <li>Spotnitz M, Idnay B, Gordon ER, Shyu R, Zhang G, <strong>Liu C</strong>, Cimino JJ, … <span class="ptitle">A survey of clinicians' views of the utility of large language models.</span> <em>Applied Clinical Informatics</em> 15(02), 306–312, 2024. </li>
+          <li>Yang J, <strong>Liu C</strong>, Deng W, Wu D, Weng C, Zhou Y, Wang K. <span class="ptitle">Enhancing phenotype recognition in clinical notes using large language models: PhenoBCBERT and PhenoGPT.</span> <em>Patterns</em> 5(1), 2024. </li>
+        </ol>
+        <div class="yr">2023</div>
+        <ol class="cv-pubs" reversed start="62">
+          <li>Linder JE, Tao R, Chung WK, Kiryluk K, <strong>Liu C</strong>, Weng C, Connolly JJ, … <span class="ptitle">Prospective, multi-site study of healthcare utilization after actionable monogenic findings from clinical sequencing.</span> <em>The American Journal of Human Genetics</em> 110(11), 1950–1958, 2023. </li>
+          <li>Spotnitz M, Acharya N, Cimino JJ, Murphy S, Namjou B, Crimmins N, … <span class="ptitle">A metadata framework for computational phenotypes.</span> <em>JAMIA Open</em> 6(2), ooad032, 2023. </li>
+          <li>Idnay B, Butler A, Fang Y, Li Z, Lee J, Ta C, <strong>Liu C</strong>, Ruotolo B, Yuan C, … <span class="ptitle">Principal investigators' perceptions on factors associated with successful recruitment in clinical trials.</span> <em>AMIA Summits on Translational Science Proceedings</em> 2023, 281, 2023. </li>
+          <li>Linder JE, Allworth A, Bland HT, Caraballo PJ, Chisholm RL, Clayton EW, … <span class="ptitle">Returning integrated genomic risk and clinical recommendations: the eMERGE study.</span> <em>Genetics in Medicine</em> 25(4), 100006, 2023. </li>
+          <li>Mavaddat N, Ficorella L, Carver T, Lee A, Cunningham AP, Lush M, … <span class="ptitle">Incorporating alternative polygenic risk scores into the BOADICEA breast cancer risk prediction model.</span> <em>Cancer Epidemiology, Biomarkers &amp; Prevention</em> 32(3), 422–427, 2023. </li>
+          <li>Brandt PS, Kho A, Luo Y, Pacheco JA, Walunas TL, Hakonarson H, … <span class="ptitle">Characterizing variability of electronic health record-driven phenotype definitions.</span> <em>Journal of the American Medical Informatics Association</em> 30(3), 427–437, 2023. </li>
+          <li>Pacheco JA, Rasmussen LV, Wiley K Jr, Person TN, Cronkite DJ, Sohn S, … <span class="ptitle">Evaluation of the portability of computable phenotypes with natural language processing in the eMERGE network.</span> <em>Scientific Reports</em> 13(1), 1971, 2023. </li>
+          <li>Idnay B, Fang Y, Butler A, Moran J, Li Z, Lee J, Ta C, <strong>Liu C</strong>, Yuan C, … <span class="ptitle">Uncovering key clinical trial features influencing recruitment.</span> <em>Journal of Clinical and Translational Science</em> 7(1), e199, 2023. </li>
+        </ol>
+        <div class="yr">2022</div>
+        <ol class="cv-pubs" reversed start="54">
+          <li>Deng Y, Pacheco JA, Ghosh A, Chung A, Mao C, Smith JC, Zhao J, … <span class="ptitle">Natural language processing to identify lupus nephritis phenotype in electronic health records.</span> <em>BMC Medical Informatics and Decision Making</em> 22(Suppl 2), 348, 2022. </li>
+          <li>Lee J, <strong>Liu C</strong>, Kim J, Chen Z, Sun Y, Rogers JR, Chung WK, Weng C. <span class="ptitle">Deep learning for rare disease: a scoping review.</span> <em>Journal of Biomedical Informatics</em> 135, 104227, 2022. </li>
+          <li>Namjou B, Lape M, Malolepsza E, DeVore SB, Weirauch MT, Dikilitas O, … <span class="ptitle">Multiancestral polygenic risk score for pediatric asthma.</span> <em>Journal of Allergy and Clinical Immunology</em> 150(5), 1086–1096, 2022. </li>
+          <li>Sherafati A, Elsekaily O, Saadatagah S, Kochan DC, Lee C, Wiesner GL, … <span class="ptitle">Pathogenic variants in arteriopathy genes detected in a targeted sequencing study: penetrance and 1-year outcomes after return of results.</span> <em>Genetics in Medicine</em> 24(10), 2123–2133, 2022. </li>
+          <li><strong>Liu C</strong>, Ta CN, Havrilla JM, Nestor JG, Spotnitz ME, Geneslaw AS, Hu Y, … <span class="ptitle">OARD: open annotations for rare diseases and their phenotypes based on real-world data.</span> <em>The American Journal of Human Genetics</em> 109(9), 1591–1604, 2022. <span class="badge">First author</span></li>
+          <li>Kim JH, Hua M, Whittington RA, Lee J, <strong>Liu C</strong>, Ta CN, Marcantonio ER, … <span class="ptitle">A machine learning approach to identifying delirium from electronic health records.</span> <em>JAMIA Open</em> 5(2), ooac042, 2022. </li>
+          <li>Khan A, Turchin MC, Patki A, Srinivasasainagendra V, Shang N, … <span class="ptitle">Genome-wide polygenic score to predict chronic kidney disease across ancestries.</span> <em>Nature Medicine</em> 28(7), 1412–1420, 2022. </li>
+          <li>Lee J, <strong>Liu C</strong>, Ta C, Weng C. <span class="ptitle">Towards better diagnosis prediction using bidirectional recurrent neural networks.</span> <em>Studies in Health Technology and Informatics</em> 290, 1054, 2022. </li>
+          <li><strong>Liu C</strong>, Liu H, Ta C, Rogers J, Butler A, Lee J, Kim J, Shang N, Weng C. <span class="ptitle">Evaluation of Criteria2Query: towards augmented intelligence for cohort identification.</span> <em>MEDINFO 2021: One World, One Health</em>, 2022. <span class="badge">First author</span></li>
+          <li>Sun Y, Tang J, Butler A, <strong>Liu C</strong>, Fang Y, Weng C. <span class="ptitle">Interactive similarity-based search of clinical trials.</span> <em>MEDINFO 2021: One World, One Health</em>, 2022. </li>
+          <li><strong>Liu C</strong>, Lee J, Ta C, Soroush A, Rogers JR, Kim JH, Natarajan K, Zucker J, … <span class="ptitle">Risk factors associated with SARS-CoV-2 breakthrough infections in fully mRNA-vaccinated individuals: retrospective analysis.</span> <em>JMIR Public Health and Surveillance</em> 8(5), e35311, 2022. <span class="badge">First author</span></li>
+          <li>Glazer AM, Davogustto G, Shaffer CM, Vanoye CG, Desai RR, … <span class="ptitle">Arrhythmia variant associations and reclassifications in the eMERGE-III sequencing study.</span> <em>Circulation</em> 145(12), 877–891, 2022. </li>
+          <li>Rogers JR, Pavisic J, Ta CN, <strong>Liu C</strong>, Soroush A, Cheung YK, Hripcsak G, … <span class="ptitle">Leveraging electronic health record data for clinical trial planning by assessing eligibility criteria's impact on patient count and safety.</span> <em>Journal of Biomedical Informatics</em> 127, 104032, 2022. </li>
+          <li>Hui D, Xiao B, Dikilitas O, Freimuth RR, Irvin MR, Jarvik GP, Kottyan L, … <span class="ptitle">Quantifying factors that affect polygenic risk score performance across diverse ancestries and age groups for body mass index.</span> <em>Pacific Symposium on Biocomputing</em> 2023, 2022. </li>
+        </ol>
+        <div class="yr">2021</div>
+        <ol class="cv-pubs" reversed start="40">
+          <li>Lee J, Kim JH, <strong>Liu C</strong>, Hripcsak G, Natarajan K, Ta C, Weng C. <span class="ptitle">Columbia Open Health Data for COVID-19 research: database analysis.</span> <em>Journal of Medical Internet Research</em> 23(9), e31122, 2021. </li>
+          <li><strong>Liu C</strong>, Zeinomar N, Chung WK, Kiryluk K, Gharavi AG, Hripcsak G, … <span class="ptitle">Generalizability of polygenic risk scores for breast cancer among women with European, African, and Latinx ancestry.</span> <em>JAMA Network Open</em> 4(8), e2119084, 2021. <span class="badge">First author</span></li>
+          <li>Fan X, Wynn J, Shang N, <strong>Liu C</strong>, Fedotov A, Hallquist MLG, Buchanan AH, … <span class="ptitle">Penetrance of breast cancer susceptibility genes from the eMERGE III network.</span> <em>JNCI Cancer Spectrum</em> 5(4), pkab044, 2021. </li>
+          <li>Havrilla JM, Zhao M, <strong>Liu C</strong>, Weng C, Helbig I, Bhoj E, Wang K. <span class="ptitle">Clinical phenotypic spectrum of 4095 individuals with Down syndrome from text mining of electronic health records.</span> <em>Genes</em> 12(8), 1159, 2021. </li>
+          <li>Havrilla JM, <strong>Liu C</strong>, Dong X, Weng C, Wang K. <span class="ptitle">PhenCards: a data resource linking human phenotype information to biomedical knowledge.</span> <em>Genome Medicine</em> 13(1), 91, 2021. </li>
+          <li>Fang Y, Kim JH, Idnay BR, Aragon Garcia R, Castillo CE, Sun Y, Liu H, … <span class="ptitle">Participatory design of a clinical trial eligibility criteria simplification method.</span> <em>Public Health and Informatics: Proceedings of MIE 2021</em>, 984–988, 2021. </li>
+          <li>Rogers JR, <strong>Liu C</strong>, Hripcsak G, Cheung YK, Weng C. <span class="ptitle">Comparison of clinical characteristics between clinical trial participants and nonparticipants using electronic health record data.</span> <em>JAMA Network Open</em> 4(4), e214732, 2021. </li>
+          <li>Lee J, <strong>Liu C</strong>, Kim JH, Butler A, Shang N, Pang C, Natarajan K, Ryan P, … <span class="ptitle">Comparative effectiveness of medical concept embedding for feature engineering in phenotyping.</span> <em>JAMIA Open</em> 4(2), ooab028, 2021. <span class="badge">Co-first author</span></li>
+          <li>Sun Y, Butler A, Lin F, Liu H, Stewart LA, Kim JH, Idnay BRS, Ge Q, Wei X, … <span class="ptitle">The COVID-19 Trial Finder.</span> <em>Journal of the American Medical Informatics Association</em> 28(3), 616–621, 2021. </li>
+          <li>Lee J, Ta C, Kim JH, <strong>Liu C</strong>, Weng C. <span class="ptitle">Severity prediction for COVID-19 patients via recurrent neural networks.</span> <em>AMIA Annual Symposium Proceedings</em> 2021, 374, 2021. </li>
+          <li>Kim JH, Ta CN, <strong>Liu C</strong>, Sung C, Butler AM, Stewart LA, Ena L, Rogers JR, … <span class="ptitle">Towards clinical data-driven eligibility criteria optimization for interventional COVID-19 clinical trials.</span> <em>Journal of the American Medical Informatics Association</em> 28(1), 14–22, 2021. </li>
+        </ol>
+        <div class="yr">2020</div>
+        <ol class="cv-pubs" reversed start="29">
+          <li>Peng J, Zhao M, Havrilla J, <strong>Liu C</strong>, Weng C, Guthrie W, Schultz R, Wang K, … <span class="ptitle">Natural language processing (NLP) tools in extracting biomedical concepts from research articles: a case study on autism spectrum disorder.</span> <em>BMC Medical Informatics and Decision Making</em> 20(Suppl 11), 322, 2020. </li>
+          <li>Wang L, Wang Q, Bai H, <strong>Liu C</strong>, Liu W, Zhang Y, Jiang L, Xu H, Wang K, … <span class="ptitle">EHR2Vec: representation learning of medical concepts from temporal patterns of clinical notes based on self-attention mechanism.</span> <em>Frontiers in Genetics</em> 11, 630, 2020. </li>
+          <li>Zhao M, Havrilla JM, Fang L, Chen Y, Peng J, <strong>Liu C</strong>, Wu C, Sarmady M, … <span class="ptitle">Phen2Gene: rapid phenotype-driven gene prioritization for rare diseases.</span> <em>NAR Genomics and Bioinformatics</em> 2(2), lqaa032, 2020. </li>
+        </ol>
+        <div class="yr">2019</div>
+        <ol class="cv-pubs" reversed start="26">
+          <li><strong>Liu C</strong>, Ta CN, Rogers JR, Li Z, Lee J, Butler AM, Shang N, Kury FSP, … <span class="ptitle">Ensembles of natural language processing systems for portable phenotyping solutions.</span> <em>Journal of Biomedical Informatics</em> 100, 103318, 2019. <span class="badge">First author</span></li>
+          <li>Shang N, <strong>Liu C</strong>, Rasmussen LV, Ta CN, Caroll RJ, Benoit B, Lingren T, … <span class="ptitle">Making work visible for electronic phenotype implementation: lessons learned from the eMERGE network.</span> <em>Journal of Biomedical Informatics</em> 99, 103293, 2019. <span class="badge">Co-first author</span></li>
+          <li>Zouk H, Venner E, Lennon NJ, Muzny DM, Abrams D, Adunyah S, … <span class="ptitle">Harmonizing clinical sequencing and interpretation for the eMERGE III network.</span> <em>The American Journal of Human Genetics</em> 105(3), 588–605, 2019. </li>
+          <li><strong>Liu C</strong>, Yuan C, Butler AM, Carvajal RD, Li ZR, Ta CN, Weng C. <span class="ptitle">DQueST: dynamic questionnaire for search of clinical trials.</span> <em>Journal of the American Medical Informatics Association</em> 26(11), 1333–1343, 2019. <span class="badge">First author</span></li>
+          <li>Hripcsak G, Shang N, Peissig PL, Rasmussen LV, <strong>Liu C</strong>, Benoit B, … <span class="ptitle">Facilitating phenotype transfer using a common data model.</span> <em>Journal of Biomedical Informatics</em> 96, 103253, 2019. </li>
+          <li><strong>Liu C</strong>, Peres Kury FS, Li Z, Ta C, Wang K, Weng C. <span class="ptitle">Doc2Hpo: a web application for efficient and accurate HPO concept curation.</span> <em>Nucleic Acids Research</em> 47(W1), W566–W570, 2019. <span class="badge">First author</span></li>
+          <li>Wang X, Zhang Z, Qing W, Liu S, <strong>Liu C</strong>, Genchev G, Hui L, Zhao H, Lu H. <span class="ptitle">RePhine: a regression-based pharmacogenomic and ChIP-seq data integration method for identification of novel transcriptional regulators associated with response to cancer drug therapy.</span> <em>Genomics, Proteomics &amp; Bioinformatics</em>, 2019. </li>
+        </ol>
+        <div class="yr">2018</div>
+        <ol class="cv-pubs" reversed start="19">
+          <li>Bergau DM, <strong>Liu C</strong>, Magin R, Lu H. <span class="ptitle">Machine-learning prediction of drug-induced cardiac arrhythmia: analysis of gene expression and clustering.</span> <em>Critical Reviews in Biomedical Engineering</em> 46(3), 2018. </li>
+          <li><strong>Liu C</strong>, Yuan C, Pua E, Harris P, Weng C. <span class="ptitle">Dynamic questionnaire generation for efficient patient search of trials.</span> <em>AMIA Annual Symposium Proceedings</em>, 2018. <span class="badge">First author</span></li>
+        </ol>
+        <div class="yr">2017</div>
+        <ol class="cv-pubs" reversed start="17">
+          <li>Bergau DM, <strong>Liu C</strong>, Lu H. <span class="ptitle">Prediction of human QT prolongation liability based on pre-clinical RNA expression profiles.</span> <em>IEEE International Conference on Bioinformatics and Biomedicine (BIBM)</em>, 2017. </li>
+          <li><strong>Liu C</strong>, Wang X, Genchev GZ, Lu H. <span class="ptitle">Multi-omics facilitated variable selection in Cox-regression model for cancer prognosis prediction.</span> <em>Methods</em> 124, 100–107, 2017. <span class="badge">First author</span></li>
+          <li>Carson MB, <strong>Liu C</strong>, Lu Y, Jia C, Lu H. <span class="ptitle">A disease similarity matrix based on the uniqueness of shared genes.</span> <em>BMC Medical Genomics</em> 10(Suppl 1), 26, 2017. </li>
+          <li>Szilágyi KL, <strong>Liu C</strong>, Zhang X, Wang T, Fortman JD, Zhang W, Garcia JGN. <span class="ptitle">Epigenetic contribution of the myosin light chain kinase gene to the risk for acute respiratory distress syndrome.</span> <em>Translational Research</em> 180, 12–21, 2017. <span class="badge">Co-first author</span></li>
+          <li>Gu J, Chukhman M, Lu Y, <strong>Liu C</strong>, Liu S, Lu H. <span class="ptitle">RNA-seq based transcription characterization of fusion breakpoints as a potential estimator for its oncogenic potential.</span> <em>BioMed Research International</em> 2017, 9829175, 2017. </li>
+        </ol>
+        <div class="yr">2016</div>
+        <ol class="cv-pubs" reversed start="12">
+          <li><strong>Liu C</strong>, Jiang J, Gu J, Yu Z, Wang T, Lu H. <span class="ptitle">High-dimensional omics data analysis using a variable screening protocol with prior knowledge integration (SKI).</span> <em>BMC Systems Biology</em> 10(Suppl 4), 118, 2016. <span class="badge">First author</span></li>
+          <li>Gu J, Lu Y, Liu S, <strong>Liu C</strong>, Lu H. <span class="ptitle">A novel scoring estimator to screening for oncogenic chimeric transcripts in cancer transcriptome sequencing.</span> <em>IEEE International Conference on Bioinformatics and Biomedicine (BIBM)</em>, 2016. </li>
+          <li>Zhang Z, Zheng Y, Zhang X, <strong>Liu C</strong>, Joyce BT, Kibbe WA, Hou L, Zhang W. <span class="ptitle">Linking short tandem repeat polymorphisms with cytosine modifications in human lymphoblastoid cell lines.</span> <em>Human Genetics</em> 135(2), 223–232, 2016. </li>
+          <li>Qin W, <strong>Liu C</strong>, Sodhi M, Lu H. <span class="ptitle">Meta-analysis of sex differences in gene expression in schizophrenia.</span> <em>BMC Systems Biology</em> 10(Suppl 1), S9, 2016. </li>
+          <li>Morrison G, <strong>Liu C</strong>, Wing C, Delaney SM, Zhang W, Dolan ME. <span class="ptitle">Evaluation of inter-batch differences in stem-cell derived neurons.</span> <em>Stem Cell Research</em> 16(1), 140–148, 2016. <span class="badge">Co-first author</span></li>
+        </ol>
+        <div class="yr">2015</div>
+        <ol class="cv-pubs" reversed start="7">
+          <li><strong>Liu C</strong>, Xu J, Chen Y, Guo X, Zheng Y, Wang Q, Chen Y, Ni N, Zhu Y, … <span class="ptitle">Characterization of genome-wide H3K27ac profiles reveals a distinct PM2.5-associated histone modification signature.</span> <em>Environmental Health</em> 14, 65, 2015. <span class="badge">First author</span></li>
+          <li>Zhang W, Gamazon ER, Zhang X, Konkashbaev A, <strong>Liu C</strong>, Szilagyi KL, … <span class="ptitle">SCAN database: facilitating integrative analyses of cytosine modification and expression QTL.</span> <em>Database</em> 2015, bav025, 2015. </li>
+        </ol>
+        <div class="yr">2014</div>
+        <ol class="cv-pubs" reversed start="5">
+          <li>Gu J, Lu Y, <strong>Liu C</strong>, Lu H. <span class="ptitle">Multiclass classification of sarcomas using pathway based feature selection method.</span> <em>Journal of Theoretical Biology</em> 362, 3–8, 2014. </li>
+          <li>Zhang X, Moen EL, <strong>Liu C</strong>, Mu W, Gamazon ER, Delaney SM, Wing C, … <span class="ptitle">Linking the genetic architecture of cytosine modifications with human complex traits.</span> <em>Human Molecular Genetics</em> 23(22), 5893–5905, 2014. </li>
+          <li>Zhang X, Mu W, <strong>Liu C</strong>, Zhang W. <span class="ptitle">Ancestry-informative markers for African Americans based on the Affymetrix Pan-African genotyping array.</span> <em>PeerJ</em> 2, e660, 2014. </li>
+        </ol>
+        <div class="yr">2012</div>
+        <ol class="cv-pubs" reversed start="2">
+          <li>Carson MB, <strong>Liu C</strong>, Lu H. <span class="ptitle">Knowledge mining of disease network can provide new insights in cancer research through analysis of other diseases.</span> <em>Journal of Carcinogenesis &amp; Mutagenesis</em> 3(1), e103, 2012. </li>
+        </ol>
+        <div class="yr">2011</div>
+        <ol class="cv-pubs" reversed start="1">
+          <li>Xu J, Dou T, <strong>Liu C</strong>, Fu M, Huang Y, Gu S, Zhou Y, Xie Y. <span class="ptitle">The evolution of alternative splicing exons in vascular endothelial growth factor A.</span> <em>Gene</em> 487(2), 143–150, 2011. </li>
+        </ol>
+        <h3>Preprints</h3>
+        <ol class="cv-pubs" reversed start="5">
+          <li><strong>Liu C</strong>, Geltzeiler A, Afyouni A, Nie M, Ravi K, French C, Chung W. <span class="ptitle">RESCUE: an end-to-end multi-agent LLM system for proactive rare-disease patient screening in the EHR.</span> <em>medRxiv</em>, 2026. <a href="https://doi.org/10.64898/2026.06.24.26356357">doi</a> <span class="badge">First author</span></li>
+          <li>Nie M, Chung W, Waxler J, Lee M, Weng C, Lewis R, Ahimaz P, Wang K, … <span class="ptitle">Hard to halt: automation bias in agent-driven sequencing prior authorization workflows.</span> <em>medRxiv</em>, 2026. <a href="https://doi.org/10.64898/2026.06.16.26355782">doi</a> </li>
+          <li>Chen S, Nguyen QM, Hu Y, <strong>Liu C</strong>, Weng C, Wang K. <span class="ptitle">PhenoSS: phenotype semantic similarity-based approach for rare disease prediction and patient clustering.</span> <em>medRxiv</em>, 2026. </li>
+          <li>Wagholikar KB, Pacheco JA, Gordon AS, Khan A, Khales BN, Benoit B, … <span class="ptitle">Current limitations of electronic health record systems in supporting pragmatic clinical trials: insights from the eMERGE consortium.</span> <em>medRxiv</em>, 2025. </li>
+          <li>Wu D, Yang J, <strong>Liu C</strong>, Hsieh TC, Marchi E, Blair J, Krawitz P, Weng C, … <span class="ptitle">GestaltMML: enhancing rare genetic disease diagnosis through multimodal machine learning combining facial images and clinical texts.</span> <em>arXiv</em>:2312.15320, 2024. </li>
+        </ol>
+        <h3>Book Chapters</h3>
+        <ol class="cv-pubs" reversed start="2">
+          <li>Ta CN, <strong>Liu C</strong>, Weng C. <span class="ptitle">Identifying phenotypes for earlier diagnosis of rare diseases.</span> In: <em>Intelligent Health Systems &ndash; From Technology to Data and Knowledge</em>, 2025. </li>
+          <li><strong>Liu C</strong>, Chen W, Zhang W. <span class="ptitle">Essential pharmacogenomic biomarkers in clinical practice (Chapter 3).</span> In: <em>Applying Pharmacogenomics in Therapeutics</em>, pp. 51–74. CRC Press, 2016. <span class="badge">First author</span></li>
+        </ol>
+        <h3>Selected Conference Abstracts</h3>
+        <ol class="cv-pubs" reversed start="4">
+          <li>Ro V, Gibbons JB, Ta CN, <strong>Liu C</strong>, Chung WK, Weng C, Crew KD. <span class="ptitle">Association between allostatic load and clinical and sociodemographic risk factors for breast cancer among diverse women undergoing screening mammography (PS3-03-30).</span> <em>Clinical Cancer Research</em> 32(4_Suppl), 2026. </li>
+          <li>Marathe P, Golfinopoulos L, Suckiel S, Odgis J, Bonini K, Hanks S, … <span class="ptitle">Polygenic risk for hypercholesterolemia elicits comparable clinical engagement as monogenic familial hypercholesterolemia results: findings from the eMERGE IV study (P504).</span> <em>Genetics in Medicine Open</em> 4, 103996, 2026. </li>
+          <li>Hanks S, Suckiel S, Golfinopoulos L, Marathe P, Odgis J, Bonini K, … <span class="ptitle">An LDL-C polygenic risk score enables early identification of individuals at high risk for hypercholesterolemia who may otherwise be missed (O33).</span> <em>Genetics in Medicine Open</em> 4, 2026. </li>
+          <li>Gordon ER, Ta CN, <strong>Liu C</strong>, Trager MH, Schreidah CM, Adeuyan O, … <span class="ptitle">Clusters with luster: application of unsupervised machine learning pipeline and subgroup analysis for CTCL patients prior to diagnosis.</span> <em>Journal of the American Academy of Dermatology</em> 91(3), AB161, 2024. </li>
+        </ol>
+      </section>
 
-            </p>
-            <p>
-                Khan, A., ..., <strong>Liu, C.</strong>, ..., & Kiryluk, K. (2022). Genome-wide polygenic score to
-                predict chronic kidney disease across ancestries. Nature Medicine, 1-9.
-            </p>
-            <p>
-                Namjou, B., ..., <strong>Liu, C.</strong>, ..., & eMERGE Network, T. (2022). Multiancestral polygenic
-                risk score for pediatric asthma. Journal of Allergy and Clinical Immunology.
-            </p>
-            <p>
-                <strong>Liu, C.</strong>, Lee, J., Ta, C., Soroush, A., Rogers, J., Kim, J. H., ... & Weng, C. (2022). A
-                Retrospective Analysis of Risk Factors Associated with the SARS-CoV-2 Breakthrough in Fully mRNA
-                Vaccinated Individuals. JMIR Public Health and Surveillance.
-            </p>
-            <p>
-                Glazer, A. M., ..., <strong>Liu, C.</strong>, ..., & Roden, D. M. (2022). Arrhythmia variant
-                associations and reclassifications in the eMERGE-III sequencing study. Circulation, 145(12), 877-891.
-            </p>
-            <p>
-                Rogers, J. R., Pavisic, J., Ta, C. N., Liu, C., Soroush, A., Cheung, Y. K., ... & Weng, C. (2022).
-                Leveraging electronic health record data for clinical trial planning by assessing eligibility criteria’s
-                impact on patient count and safety. Journal of Biomedical Informatics, 127, 104032.
-            </p>
-            <p>
-                Havrilla, J. M., <strong>Liu, C.</strong>, Dong, X., Weng, C., & Wang, K. (2021).
-                PhenCards: a data resource linking human phenotype information to biomedical knowledge. Genome medicine,
-                13(1), 1-9.
-            </p>
-            <p>
-                Lee, J., Kim, J. H., <strong>Liu, C.</strong>, Hripcsak, G., Natarajan, K., Ta, C., & Weng, C. (2021).
-                Columbia Open Health Data for COVID-19 Research: Database Analysis. Journal of Medical Internet
-                Research, 23(9), e31122.
-            </p>
-            <p>
-                <strong>Liu, C.</strong>, Zeinomar, N., Chung, W. K., Kiryluk, K., Gharavi, A. G., Hripcsak, G., ... &
-                Weng, C. (2021).
-                Generalizability of Polygenic Risk Scores for Breast Cancer Among Women With European, African, and
-                Latinx Ancestry. JAMA Network Open, 4(8), e2119084-e2119084.
-            </p>
-            <p>
-                Havrilla, J. M., Zhao, M., <strong>Liu, C.</strong>, Weng, C., Helbig, I., Bhoj, E., & Wang, K. (2021).
-                Clinical Phenotypic Spectrum of 4095 Individuals with Down Syndrome from Text Mining of Electronic
-                Health Records. Genes, 12(8), 1159.
-            </p>
-            <p>
-                Fan, X., Wynn, J., Shang, N.,<strong>Liu, C.</strong>, Fedotov, A., Hallquist, M. L., ... & Chung, W. K.
-                (2021).
-                Penetrance of Breast Cancer Susceptibility Genes from the eMERGE III Network. JNCI Cancer Spectrum.
-            </p>
-            <span class="author_icon">C</span>
-            <p>
-                Fang, Y., ... <strong>Liu, C.</strong> & Weng, C. (2021).
-                Participatory Design of a Clinical Trial Eligibility Criteria Simplification Method. Studies in Health
-                Technology and Informatics, 281, 984-988.
-            </p>
-            <span class="author_icon">F</span>
-            <p>
-                Lee, J., <strong>Liu, C.</strong>, Kim, J. H., Butler, A., Shang, N., Pang, C., ... & Weng, C. (2021).
-                Comparative effectiveness of medical concept embedding for feature engineering in phenotyping. JAMIA
-                open, 4(2), ooab028.
-            </p>
-            <p>
-                Kim, J. H., Ta, C. N., <strong>Liu, C.</strong>, Sung, C., Butler, A. M., Stewart, L. A., ... & Weng, C.
-                (2021).
-                Towards clinical data-driven eligibility criteria optimization for interventional COVID-19 clinical
-                trials.
-                <em>Journal of the American Medical Informatics Association</em>, 28(1), 14-22.
-            </p>
-            <p>
-                Lee, J., Ta, C., Kim, J. H., <strong>Liu, C.</strong>, & Weng, C. (2021). Severity Prediction for
-                COVID-19 Patients via Recurrent Neural Networks. In AMIA Annual Symposium Proceedings (Vol. 2021, p.
-                374). American Medical Informatics Association.
-            </p>
-            <p>
-                Peng, J., Zhao, M., Havrilla, J., <strong>Liu, C.</strong>, Weng, C., Guthrie, W., ... & Zhou, Y.
-                (2020).
-                Natural language processing (NLP) tools in extracting biomedical concepts from research articles: a case
-                study on autism spectrum disorder.
-                <em>BMC Medical Informatics and Decision Making</em>, 20(11), 1-9.
-            </p>
-            <p>
-                Sun, Y., Butler, A., Lin, F., Liu, H., Stewart, L. A., Kim, J. H., <strong>Liu, C.</strong>,... & Weng,
-                C. (2021).
-                The COVID-19 Trial Finder. <em>Journal of the American Medical Informatics Association</em>.
-            </p>
-            <p>
-                Wang, L., Wang, Q., Bai, H., <strong>Liu, C.</strong>, Liu, W., Zhang, Y., ... & Zhou, Y. (2020).
-                EHR2Vec: Representation Learning of Medical Concepts From Temporal Patterns of Clinical Notes Based on
-                Self-Attention Mechanism.
-                <em>Frontiers in genetics</em>, 11, 630.
-            </p>
-            <p>
-                Zhao, M., Havrilla, J. M., Fang, L., Chen, Y., Peng, J., <strong>Liu, C.</strong>, ... & Wang, K.
-                (2020).
-                Phen2Gene: rapid phenotype-driven gene prioritization for rare diseases. <em>NAR genomics and
-                    bioinformatics</em>, 2(2), lqaa032.
-            </p>
-            <p>
-                <strong>Liu, C.</strong>, Yuan, C., Li, Z., Ta, C., & Weng, C. (2019). Ensembles of Natural Language
-                Processing Systems for Portable Phenotyping Solutions. <em>Journal of biomedical informatics</em>,
-                103318.
-            </p>
-            <p>
-                Wang, X., Zhang, Z., Qing, W., Liu, S., <strong>Liu, C.</strong>; Genchev, G.; Hui, L., Zhao, H., & Lu,
-                H. (2019) RePhine: A Regression based Pharmacogenomic and ChIP-seq data integration method
-                for identification of novel transcriptional regulators associated with response to cancer drug therapy.
-                <em>Genomics Proteomics and Bioinformatics</em>, accepted.
-            </p>
-            <span class="author_icon">F</span>
-            <p>
-                Shang, N., <strong>Liu, C.</strong>, Rasmussen, L. V., Ta, C. N., Caroll, R. J., Benoit, B., ... & Wei,
-                W. Q. (2019). Making work visible for electronic phenotype implementation: lessons learned from the
-                eMERGE network. <em>Journal of biomedical informatics</em>, 103293.
-            </p>
-            <p>
-                Zouk, H., ...,<strong>Liu, C.</strong> & Mukherjee, S. (2019).
-                Harmonizing clinical sequencing and interpretation for the eMERGE III network. The American Journal of
-                Human Genetics, 105(3), 588-605.
-            </p>
-            <p>
-                <strong>Liu, C.</strong>, Yuan, C., Butler, A. M., Carvajal, R. D., Li, Z. R., Ta, C. N., & Weng, C.
-                (2019). DQueST: dynamic questionnaire for search of clinical trials. <em>Journal of the American Medical
-                    Informatics Association</em>, 26(11), 1333-1343.
-            </p>
-            <p>
-                Hripcsak, G., Shang, N., Peissig, P. L., Rasmussen, L. V., <strong>Liu, C.</strong>, Benoit, B., ... &
-                Gainer, V. S.
-                (2019). Facilitating phenotype transfer using a common data model. <em>Journal of biomedical
-                    informatics</em>, 103253.
-            </p>
-            <p>
-                <strong>Liu, C.</strong>, Kury, P., Sampaio, F., Li, Z., Ta, C., Wang, K., & Weng, C. (2019). Doc2Hpo: a
-                web application for efficient and accurate HPO concept curation. <em>Nucleic acids research</em>.
-            </p>
-            <span class="author_icon">C</span>
-            <p>
-                <strong>Liu, C.</strong>, Yuan, C., Pua, E., Harris, P., & Weng, C. (2018). Dynamic Questionnaire
-                Generation for Efficient Patient Search of Trials. <em>AMIA annual symposium</em>.
-            </p>
-            <p>
-                <strong>Liu, C.</strong>, Wang, X., Genchev, G. Z., & Lu, H. (2017). Multi-omics facilitated variable
-                selection in Cox-regression model for cancer prognosis prediction. <em>Methods</em>, 124, 100-107.
-            </p>
-            <span class="author_icon">C</span>
-            <p>
-                Bergau, D., <strong>Liu, C.</strong>, & Lu, H. (2017). Prediction of human QT prolongation liability
-                based on pre- clinical RNA expression profiles, <em>IEEE International Conference on Bioinformatics and
-                    Biomedicine (BIBM)</em>
-            </p>
-            <p>
-                Carson, M. B., <strong>Liu, C.</strong>, Lu, Y., Jia, C., & Lu, H. (2017). A disease similarity matrix
-                based on the uniqueness of shared genes. <em>BMC medical genomics</em>, 10(1), 26.
-            </p>
-            <span class="author_icon">F</span>
-            <p>
-                Szilágyi, K. L., <strong>Liu, C.</strong>, Zhang, X., Wang, T., Fortman, J. D., Zhang, W., & Garcia, J.
-                G. (2017). Epigenetic contribution of the myosin light chain kinase gene to the risk for acute
-                respiratory distress syndrome. <em>Translational Research</em>, 180, 12-21.
-            </p>
-            <span class="author_icon">C</span>
-            <p>
-                Gu J., Lu Y., Liu S., <strong>Liu, C.</strong>, & Lu H. (2016). A novel scoring estimator to screening
-                for
-                oncogenic chimeric transcripts in cancer transcriptome sequencing, <em>IEEE International Conference
-                    on Bioinformatics and Biomedicine (BIBM)</em>.
-            </p>
-            <span class="author_icon">B</span>
-            <p>
-                <strong>Liu, C.</strong>, Chen, W., & Zhang, W. (2016). Essential Pharmacogenomic Biomarkers in Clinical
-                Practice (Chapter 3). <em>In Applying Pharmacogenomics in Therapeutics</em> (pp. 51-74). CRC Press.
-            </p>
-            <p>
-                <strong>Liu, C.</strong>, Jiang, J., Gu, J., Yu, Z., Wang, T., & Lu, H. (2016). High-dimensional omics
-                data
-                analysis using a variable screening protocol with prior knowledge integration (SKI). <em>BMC Systems
-                    Biology</em>, 10(4), 457.
-            </p>
-            <span class="author_icon">F</span>
-            <p>
-                Morrison, G., <strong>Liu, C.</strong>, Wing, C., Delaney, S. M., Zhang, W., & Dolan, M. E. (2016).
-                Evaluation of inter-batch differences in stem-cell derived neurons. <em>Stem cell research</em>, 16(1),
-                140-
-                148.
-            </p>
-            <p>
-                Qin, W., <strong>Liu, C.</strong>, Sodhi, M., & Lu, H. (2016). Meta-analysis of sex differences in gene
-                expression
-                in schizophrenia. <em>BMC systems biology</em>, 10(1), S9.
-            </p>
-            <p>
-                <strong>Liu, C.</strong>, Xu, J., Chen, Y., Guo, X., Zheng, Y., Wang, Q., ... & Baccarelli, A. (2015).
-                Characterization of genome-wide H3K27ac profiles reveals a distinct PM 2.5-associated histone
-                modification signature. <em>Environmental Health</em>, 14(1), 65.
-            </p>
-            <p>
-                Zhang, W., Gamazon, E. R., Zhang, X., Konkashbaev, A., <strong>Liu, C.</strong>,... & Cox, N. J. (2015).
-                SCAN
-                database: facilitating integrative analyses of cytosine modification and expression QTL.
-                <em>Database</em>, bav025.
-            </p>
-            <p>
-                Gu, J. L., Lu, Y., <strong>Liu, C.</strong>, & Lu, H. (2014). Multiclass classification of sarcomas
-                using pathway
-                based feature selection method. <em>Journal of theoretical biology</em>, 362, 3-8.
-            </p>
-            <p>
-                Zhang, X., Moen, E. L., <strong>Liu, C.</strong>, Mu, W., Gamazon, E. R., ... & Zhang, W. (2014).
-                Linking the
-                genetic architecture of cytosine modifications with human complex traits. <em>Human molecular
-                    genetics</em>, 23(22), 5893-5905.
-            </p>
-            <p>
-                Zhang, X., Mu, W., <strong>Liu, C.</strong>, & Zhang, W. (2014). Ancestry-informative markers for
-                African
-                Americans based on the Affymetrix Pan-African genotyping array. <em>PeerJ</em>, 2, e660.
-            </p>
-            <p>
-                Carson, M.B., <strong>Liu, C.</strong>, & Lu, H. (2012). Knowledge Mining of Disease Network can Provide
-                New Insights in Cancer Research through Analysis of Other Diseases. <em>Journal of Carcinogenesis &
-                    Mutagenesis</em>, Vol 3(1): e103.
-            </p>
-            <p>
-                Xu, J., Dou, T., <strong>Liu, C.</strong>, Fu, M., Huang, Y., Gu, S., ... & Xie, Y. (2011). The
-                evolution of
-                alternative splicing exons in vascular endothelial growth factor A. <em>Gene</em>, 487(2), 143-150.
-            </p>
+    <p class="legend" style="margin:24px 0 56px;">Last updated November 2026.</p>
+  </main>
 
-
-            <br>
-        </div>
-
-
-        <h2>Invited Talks and Panels</h2>
-        <hr>
-
-
-
-        <div class="section">
-            <p>
-                AMIA Informatics Summit, Panel presentation, Virtual. Mar 14, 2023
-            </p>
-            <p>
-                NHGRI AGMR Annual Grantee Meeting, Oral presentation, Virtual, Mar 1, 2023
-             
-            </p>
-            <p>
-                Columbia DBMI Specifal Seminar, Oral presetnation, Virtual. May 02, 2022
-            </p>
-            <p>
-                American Society of Human Genetics, Annual Meeting, Poster presetnation, Virtual. October 18, 2021
-            </p>
-            <p>
-                International Medical Informatics Association, MedInfo, Oral presetnation, Virtual, Oct 2, 2021
-            </p>
-            <p>
-                COVID-19 Virtual Symposium, Oral presetnation, Virtual. October 7, 2020
-            </p>
-            <p>
-                eMERGE Network Steering Committee Meeting, Oral presetnation, Bethesda, MD. February 19, 2020
-            </p>
-            <p>
-                American Society of Human Genetics, Annual Meeting, Poster presetnation, Houston, TX. October 18, 2019
-            </p>
-            <p>
-                Observational Health Data Sciences and Informatics Annual Symposium, Cohort definition workshop. North
-                Bethesda, Sep.14th, 2019
-            </p>
-            <p>
-                American Medical Informatics Association Annual Symposium, Oral presentation. San
-                Francisco, Nov.6th, 2018
-            </p>
-            <p>
-                American Medical Informatics Association Annual Symposium, Oral presentation. San Francisco, Nov.7th,
-                2018
-            </p>
-            <p>
-                Observational Health Data Sciences and Informatics Annual Symposium, Software demonstration. North
-                Bethesda, Oct.12th, 2018
-            </p>
-            <p>
-                Data Science Day at Columbia, Software demonstration. New York, Mar.28th, 2018.
-            </p>
-            <p>
-                Department of Biomedical Informatics, Columbia University, Seminar talk. New York, Dec. 17th, 2017
-            </p>
-            <p>
-                Department of System Biology, Columbia University, Seminar talk. New York, Oct 27th, 2017
-            </p>
-            <p>
-                Department of Oncology Biotherapeutic Discovery, Invited talk. Pfizer, Pearl River, Oct. 18, 2017
-            </p>
-
-            <p>
-                Department of Computer Science, Hunter College, Seminar talk. CUNY, New York, Oct. 5th, 2017
-            </p>
-            <p>
-                IEEE International Conference on Bioinformatics and Biomedicine (BIBM), Oral presentation. Shenzheng,
-                Nov.13th, 2016
-            </p>
-            <p>
-                International Conference on Genome Informatics, Oral presentation. Shanghai, Oct.5th, 2016
-            </p>
-            <p>
-                American Society of Human Genetics, Annual Meeting, Poster presetnation, San Diego, CA. October 20, 2014
-            </p>
-        </div>
-
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-logos">
+        <a class="hms-lockup" href="https://hms.harvard.edu/" aria-label="Harvard Medical School">
+          <img src="../assets/img/harvard-shield.svg" alt="">
+          <span>Harvard<br>Medical School</span>
+        </a>
+        <a href="https://www.childrenshospital.org/" aria-label="Boston Children's Hospital">
+          <img class="bch-logo" src="../assets/img/bch-logo-white.svg" alt="Boston Children's Hospital">
+        </a>
+      </div>
+      <div>
+        <a href="../index.html">CliGenAILab</a> &middot; <a href="cv.html">CV</a> &middot;
+        <a href="https://scholar.google.com/citations?user=0Vuoat4AAAAJ&amp;hl=en">Scholar</a> &middot;
+        <a href="https://github.com/stormliucong">GitHub</a>
+      </div>
+      <div class="footer-meta">&copy; 2026 Cong Liu</div>
+    </div>
+  </footer>
 </body>
-<!-- <script>
-    document.getElementById('e').value = new Date().toISOString().substring(0, 10);
-</script> -->
-
 </html>
