@@ -1,171 +1,285 @@
-<!-- A TEMPLATE FOR LAB JUST PURE HTMLS -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="">
-
-    <title>Cong Liu's Personal Page</title>
-
-    <!-- Bootstrap Core CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.min.js" integrity="sha384-Y4oOpwW3duJdCWv5ly8SCFYWqFDsfob/3GkgExXKV4idmbt98QcxXYs9UoXAB7BZ" crossorigin="anonymous"></script>
-    <!-- Custom Fonts -->
-    <script src="https://kit.fontawesome.com/4c85434c90.js" crossorigin="anonymous"></script>
-    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->    
-
-</head> 
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CliGenAILab | Boston Children's Hospital &amp; Harvard Medical School</title>
+  <meta name="description" content="CliGenAILab (PI: Cong Liu, PhD) at Boston Children's Hospital and Harvard Medical School builds trustworthy AI for clinical genetics and genomics.">
+  <meta name="author" content="Cong Liu">
+  <link rel="icon" href="assets/img/harvard-shield.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
 
 <body>
-    <!-- Header -->
-    <header>
-        <div class="container text-center">
-            <!-- <img src="img/profile.png" alt="" style="border-radius: 50%; width: 50%; height: 50%; margin: 50px;">
-            
-            <div class="row">
-                <div class="col">
-                    <span style="font-family: 'Roboto'; font-size: 2em; text-align: center">Hey There! I am <br>
-                    
-                </div>
-                <div class="col">
-                    
-                </div>    
-            </div> -->
-        </div>
-    </header>
-    <!-- About Section -->
-
-    <div class="container my-5">
   <!-- Header -->
-  <header class="row mb-4" style="font-family: 'Roboto';">
-    <div class="col">
-      <h1 class="display-5 mb-2">CliGenAILab</h1>
-      <p class="lead mb-0">Advancing clinical genetics/genomics with trustworthy AI.</p>
-      
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <a class="hms-lockup" href="https://hms.harvard.edu/" aria-label="Harvard Medical School">
+          <img src="assets/img/harvard-shield.svg" alt="">
+          <span>Harvard<br>Medical School</span>
+        </a>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <a href="https://www.childrenshospital.org/" aria-label="Boston Children's Hospital">
+          <img class="bch-logo" src="assets/img/bch-logo.svg" alt="Boston Children's Hospital">
+        </a>
+      </div>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#overview">About</a>
+        <a href="#news">News</a>
+        <a href="#team">Team</a>
+        <a href="#projects">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="personal/index.html">PI</a>
+      </nav>
     </div>
   </header>
 
-  <!-- Lab Overview -->
-  <section class="row py-4 border-top" id="overview" aria-labelledby="overview-title" style="font-family: 'Roboto';"> 
-    <div class="col-lg-10">
-      <p>
-        At CliGenAILab, we explore the interface of clinical genetics and artificial intelligence to improve patient care and outcomes. 
-        We build methods and tools that translate cutting-edge research into actionable insights for clinicians and patients.
-      </p>
-      <p>
-        We collaborate with clinicians, geneticists, and data scientists to tackle complex challenges in healthcare—from developing predictive models for rare-disease diagnosis to creating agentic AI tools that support precision medicine.
-      </p>
-      <p class="mb-0">
-        We’re always looking for curious, mission-driven people to work with us. Interested in our research or a collaboration? <a href="https://connects.catalyst.harvard.edu/profiles/display/Person/222856">Get in touch.</a>
-      </p>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">Division of Genetics and Genomics &middot; Boston Children's Hospital</div>
+      <h1>CliGenAILab</h1>
+      <p class="lead">Advancing clinical genetics and genomics with trustworthy AI.</p>
+      <a class="btn btn-light" href="#news">Latest news</a>
+      <a class="btn btn-ghost" href="https://connects.catalyst.harvard.edu/profiles/display/Person/222856">Work with us</a>
+      <p class="affil">Boston Children's Hospital &middot; Harvard Medical School &middot; Boston, MA</p>
     </div>
   </section>
 
-  <!-- Research Interests -->
-  <section class="row py-4 border-top" id="interests" aria-labelledby="interests-title" style="font-family: 'Roboto';"> 
-    <div class="col-md-8">
-      <h2 id="interests-title" class="h3">Research Interests</h2>
-      <ul class="mb-0">
-        <li>Medical informatics</li>
-        <li>Clinical genetics and genomics</li>
-        <li>Electronic health records (EHRs)</li>
-        <li>Generative and agentic AI</li>
-      </ul>
-    </div>
-  </section>
+  <main>
+    <!-- Overview -->
+    <section class="section section-alt" id="overview" aria-labelledby="overview-title">
+      <div class="container split">
+        <div>
+          <div class="section-title"><h2 id="overview-title">About the Lab</h2></div>
+          <p>
+            At CliGenAILab, we explore the interface of clinical genetics and artificial intelligence to improve patient care and outcomes.
+            We build methods and tools that translate cutting-edge research into actionable insights for clinicians and patients.
+          </p>
+          <p>
+            We collaborate with clinicians, geneticists, and data scientists to tackle complex challenges in healthcare&mdash;from developing
+            predictive models for rare-disease diagnosis to creating agentic AI tools that support precision medicine.
+          </p>
+          <p>
+            We&rsquo;re always looking for curious, mission-driven people to work with us. Interested in our research or a collaboration?
+            <a href="https://connects.catalyst.harvard.edu/profiles/display/Person/222856">Get in touch.</a>
+          </p>
+        </div>
+        <aside class="card card-accent crimson" aria-labelledby="interests-title">
+          <h3 id="interests-title">Research Interests</h3>
+          <ul class="chips">
+            <li>Medical informatics</li>
+            <li>Clinical genetics &amp; genomics</li>
+            <li>Electronic health records</li>
+            <li>Generative &amp; agentic AI</li>
+            <li>Rare disease diagnosis</li>
+            <li>Learning health systems</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
 
-<!-- Latest News -->
-  <section class="row py-4 border-top" id="news" aria-labelledby="news-title" style="font-family: 'Roboto';">
-    <div class="col-lg-9">
-      <h2 id="news-title" class="h3">Latest News</h2>
-      <ul class="mb-0">
-        <li><time datetime="2026-09">Sep 2026</time> - Ravi presented his work at HMPA Postdoc Spotlight Blitz 2026</li>
-        <li><time datetime="2026-08">Aug 2026</time> - Tanay and Sowmya presented their summer research project at RSI Symposium 2026</li>
-        <li><time datetime="2026-08">Aug 2026</time> - Ravi's work was selected for BCH Folkman Oral Presentations 2026</li>
-        <li><time datetime="2026-07">July 2026</time> - Cong and Adelina's work were accepted as poster presentations for ASHG and AMIA 2026</li>
-        <li><time datetime="2026-06">Jun 2026</time> - Welcome our RSI summer interns, Tanay and Sowmya.</li>
-        <li><time datetime="2026-06">Jun 2026</time> - Paco joined as a Research Asssitant. Welcome!</li>
-        <li><time datetime="2026-06">Jun 2026</time> - Welcome our CHIP summer interns, Yudan Zhang and Sy Hwang.</li>
-        <li><time datetime="2026-05">May 2026</time> — Cong and Jun gave podium presentation at AMIA Summit at Denver.</li>
-        <li><time datetime="2026-03">Mar 2026</time> — Cong gave an agent lecture in the CHIP Faculty Didactic Lecture Series.</li>
-        <li><time datetime="2026-03">Mar 2026</time> — Jun got a PhD offer from UTHealth Houston DBMI. Congrats!</li>
-        <li><time datetime="2026-03">Mar 2026</time> — Adam joined as a Research Intern. Welcome!</li>
-        <li><time datetime="2026-02">Feb 2026</time> — Yousserf and Jun's works were accepted as podium abstracts presentations at AMIA 2026 Amplify Informatics Summit. Congrats!</li>
-        <li><time datetime="2026-02">Feb 2026</time> — Cong gave a talk at the AMIA GEN/TBI WG</li>
-        <li><time datetime="2026-02">Feb 2026</time> — FHIR-AgentEval is available now in the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12919212/">preprint</a>!</li>
-        <li><time datetime="2026-01">Jan 2026</time> — Ravi joins as a Postdoc Research Fellow</li>
-        <li><time datetime="2025-11">Nov 2025</time> — Yousserf, Jun and Adelina presented their work at <em>MidAtlantic Bioinformatics Conference</em>. </li>
-        <li><time datetime="2025-11">Nov 2025</time> — PRICE article accepted in <em>BMC Medical Informatics and Decision Making</em>. Congrats, Adelina!</li>
-        <li><time datetime="2025-09">September 2025</time> — eMERGE breast-cancer implementation paper accepted in <em>JAMIA Open</em>.</li>
-        <li><time datetime="2025-08">August 2025</time> — Perspective on Learning Health Systems published in <em>npj Health Systems</em>.</li>
-        <li><time datetime="2025-06">June 2025</time> — OT2 awarded to CHOP where Cong is a co-investigator.</li>
-        <li><time datetime="2025-06">June 2025</time> — Dr. Cong Liu promoted to Assistant Professor.</li>
-        <li><time datetime="2025-02">Feb 2025</time> — Jun joins as Research Data Scientist. Welcome!</li>
-        <li><time datetime="2025-02">Feb 2025</time> — Adelina joins as Research Data Scientist. Welcome!</li>
-        <li><time datetime="2025-02">Feb 2025</time> — Cong gave a talk at AGMR.</li>
-        <li><time datetime="2025-02">Jan 2025</time> — Cong gave a talk at CHOP.</li>
-        <li><time datetime="2025-01">Jan 2025</time> — Yousserf joins as Software Engineer. Welcome!</li>
-      </ul>
-    </div>
-  </section>
+    <!-- News -->
+    <section class="section" id="news" aria-labelledby="news-title">
+      <div class="container narrow">
+        <div class="section-title"><h2 id="news-title">Latest News</h2></div>
 
-  <!-- Lab Members -->
-  <section class="row py-4 border-top" id="members" aria-labelledby="members-title" style="font-family: 'Roboto';">
-    <div class="col-lg-10">
-      <h2 id="members-title" class="h3">Lab Members</h2>
-      <ul class="mb-0">
-        <li><a href="/personal/index.html">Cong</a> Liu, PhD — Principal Investigator; More about Cong</a></li>
-        <li>Kamalakkannan "Ravi", PhD — Postdoctoral Research Fellow</li>
-        <li>Adelina Nie, MS — Research Data Scientist</li>
-        <li>Adam Afyouni — Research Intern</li>
-        <li>Yudan Zhang - Summer Research Intern</li>
-        <li>Sy Hwang - Summer Research Intern</li>
-        <li>Tanay Arora - Summer Research Intern</li>
-        <li>Sowmya Sankaran - Summer Research Intern</li>
-        <li>Jun Kim, MS — Alumni; PhD student at UTHealth Houston DBMI</li>
-        <li>Yousserf Mokssit — Alumni; Software Engineer</li>
-        <li>Jordan Jomsky, MS — Alumni; PhD student at USC</li>
-        <li>Xinyi Zhao, MS — Alumni; Data Scientist at Apple</li>
-        <li>Ryu Sonoda, MS — Alumni; Data Scientist at EY</li>
-        <li>Jose Francisco "Paco" Borromeo - Alumni; Research Assistant</li>
-      </ul>
-    </div>
-  </section>
+        <div class="news-year">2026</div>
+        <ul class="news">
+          <li class="highlight"><time datetime="2026-10">Oct 2026</time> <span class="tag team">Welcome</span>Sanjana Gorlla joined the lab as a Research Data Analyst. Welcome!</li>
+          <li><time datetime="2026-10">Oct 2026</time> <span class="tag talk">Talk</span>Cong and Adelina presented their work at the <em>ASHG 2026 Annual Meeting</em> in Montr&eacute;al.</li>
+          <li><time datetime="2026-10">Oct 2026</time> <span class="tag talk">Talk</span>Ravi was selected as a flash-talk presenter at the <em>MidAtlantic Bioinformatics Conference (MABC) 2026</em> in Philadelphia.</li>
+          <li class="highlight"><time datetime="2026-09">Sep 2026</time> <span class="tag pub">Paper</span>Youssef&rsquo;s <strong>FHIR-AgentEval</strong> is published in <em>npj Digital Medicine</em>! <a href="https://www.nature.com/articles/s41746-026-03348-0">Read the paper</a>.</li>
+          <li><time datetime="2026-09">Sep 2026</time> <span class="tag talk">Talk</span>Ravi presented his work at the HMPA Postdoc Spotlight Blitz 2026.</li>
+          <li><time datetime="2026-08">Aug 2026</time> <span class="tag talk">Talk</span>Tanay and Sowmya presented their summer research project at the RSI Symposium 2026.</li>
+          <li><time datetime="2026-08">Aug 2026</time> <span class="tag">Award</span>Ravi&rsquo;s work was selected for the BCH Folkman Oral Presentations 2026.</li>
+          <li><time datetime="2026-07">Jul 2026</time> <span class="tag">Abstract</span>Cong and Adelina&rsquo;s work was accepted for poster presentation at ASHG 2026 and AMIA 2026.</li>
+          <li><time datetime="2026-06">Jun 2026</time> <span class="tag team">Welcome</span>Welcome to our RSI summer interns, Tanay and Sowmya.</li>
+          <li><time datetime="2026-06">Jun 2026</time> <span class="tag team">Welcome</span>Paco joined as a Research Assistant. Welcome!</li>
+          <li><time datetime="2026-06">Jun 2026</time> <span class="tag team">Welcome</span>Welcome to our CHIP summer interns, Yudan Zhang and Sy Hwang.</li>
+          <li><time datetime="2026-05">May 2026</time> <span class="tag talk">Talk</span>Cong and Jun gave podium presentations at the AMIA Amplify Informatics Summit in Denver.</li>
+          <li><time datetime="2026-03">Mar 2026</time> <span class="tag talk">Talk</span>Cong gave a lecture on AI agents in the CHIP Faculty Didactic Lecture Series.</li>
+          <li><time datetime="2026-03">Mar 2026</time> <span class="tag">Award</span>Jun received a PhD offer from UTHealth Houston DBMI. Congrats!</li>
+          <li><time datetime="2026-03">Mar 2026</time> <span class="tag team">Welcome</span>Adam joined as a Research Intern. Welcome!</li>
+          <li><time datetime="2026-02">Feb 2026</time> <span class="tag">Abstract</span>Youssef and Jun&rsquo;s work was accepted for podium presentations at the AMIA 2026 Amplify Informatics Summit. Congrats!</li>
+          <li><time datetime="2026-02">Feb 2026</time> <span class="tag talk">Talk</span>Cong gave a talk at the AMIA Genomics &amp; Translational Bioinformatics (GEN/TBI) Working Group.</li>
+          <li><time datetime="2026-02">Feb 2026</time> <span class="tag pub">Preprint</span>FHIR-AgentEval is now available as a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12919212/">preprint</a>!</li>
+          <li><time datetime="2026-01">Jan 2026</time> <span class="tag team">Welcome</span>Ravi joined as a Postdoctoral Research Fellow.</li>
+        </ul>
 
-  <!-- Current Projects -->
-  <section class="row py-4 border-top" id="projects" aria-labelledby="projects-title" style="font-family: 'Roboto';">
-    <div class="col-lg-11">
-      <h2 id="projects-title" class="h3">Current Projects</h2>
-      <ul class="mb-0">
-        <li>
-          <strong>RESCUE</strong>: R01 funded project to train machine-learning–based models using EHR data and identify patients who may benefit from exome/genome sequencing (ES/GS).
-        </li>
-        <li>
-          <strong>Multimodal Diagnosis</strong>: In partnership with CHOP and Columbia, integrating genomic, facial-image, and clinical data to improve rare-disease diagnostics.
-        </li>
-        <li>
-          <strong>eMERGE</strong>: Studying polygenic risk scores and how to integrate them into the EHR to support clinical decision-making and improve outcomes.
-        </li>
-        <li>
-          <strong>Agentic AI for Clinical Genetics</strong>: Designing and evaluating agentic architectures that go beyond simple chatbots to execute end-to-end clinical genetics/genomics workflows.
-        </li>
-        <li>
-          <strong>PRICE</strong>: Building a cost-efficient analysis framework for AI-enabled rare-disease diagnosis.
-        </li>
-        <li>
-          <strong>Patient-Centered Medical AI</strong>: Assessing the feasibility of translating hospital-trained models into patient-facing apps in collaboration with third-party partners.
-        </li>
-      </ul>
+        <details class="more">
+          <summary>Show 2025 news</summary>
+          <div class="news-year">2025</div>
+          <ul class="news">
+            <li><time datetime="2025-11">Nov 2025</time> <span class="tag talk">Talk</span>Youssef, Jun and Adelina presented their work at the <em>MidAtlantic Bioinformatics Conference</em>.</li>
+            <li><time datetime="2025-11">Nov 2025</time> <span class="tag pub">Paper</span>PRICE article accepted in <em>BMC Medical Informatics and Decision Making</em>. Congrats, Adelina!</li>
+            <li><time datetime="2025-09">Sep 2025</time> <span class="tag pub">Paper</span>eMERGE breast-cancer implementation paper accepted in <em>JAMIA Open</em>.</li>
+            <li><time datetime="2025-08">Aug 2025</time> <span class="tag pub">Paper</span>Perspective on Learning Health Systems published in <em>npj Health Systems</em>.</li>
+            <li><time datetime="2025-06">Jun 2025</time> <span class="tag">Grant</span>OT2 awarded to CHOP, with Cong as a co-investigator.</li>
+            <li><time datetime="2025-06">Jun 2025</time> <span class="tag">Award</span>Dr. Cong Liu was promoted to Assistant Professor.</li>
+            <li><time datetime="2025-02">Feb 2025</time> <span class="tag team">Welcome</span>Jun joined as a Research Data Scientist. Welcome!</li>
+            <li><time datetime="2025-02">Feb 2025</time> <span class="tag team">Welcome</span>Adelina joined as a Research Data Scientist. Welcome!</li>
+            <li><time datetime="2025-02">Feb 2025</time> <span class="tag talk">Talk</span>Cong gave a talk at the NHGRI AGMR meeting.</li>
+            <li><time datetime="2025-01">Jan 2025</time> <span class="tag talk">Talk</span>Cong gave a talk at CHOP.</li>
+            <li><time datetime="2025-01">Jan 2025</time> <span class="tag team">Welcome</span>Youssef joined as a Software Engineer. Welcome!</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="section section-alt" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-title"><h2 id="team-title">Lab Members</h2></div>
+
+        <div class="card card-accent crimson pi-card">
+          <div class="avatar c2" aria-hidden="true">CL</div>
+          <div>
+            <div class="name" style="font-size:1.15rem;"><a href="personal/index.html">Cong Liu, PhD</a></div>
+            <div class="role">Principal Investigator &middot; Assistant Professor of Pediatrics, Harvard Medical School &middot; Division of Genetics and Genomics, Boston Children's Hospital</div>
+            <div class="role" style="margin-top:4px;"><a href="personal/index.html">About Cong</a> &middot; <a href="personal/cv.html">CV</a> &middot; <a href="https://scholar.google.com/citations?user=0Vuoat4AAAAJ&amp;hl=en">Google Scholar</a></div>
+          </div>
+        </div>
+
+        <div class="group-label">Postdocs &amp; Staff</div>
+        <div class="grid grid-3">
+          <div class="card person"><div class="avatar" aria-hidden="true">KR</div><div><div class="name">Kamalakkannan &ldquo;Ravi&rdquo; Ravi, PhD</div><div class="role">Postdoctoral Research Fellow</div></div></div>
+          <div class="card person"><div class="avatar c3" aria-hidden="true">AN</div><div><div class="name">Adelina Nie, MS</div><div class="role">Research Data Scientist</div></div></div>
+          <div class="card person"><div class="avatar c4" aria-hidden="true">SG</div><div><div class="name">Sanjana Gorlla</div><div class="role">Research Data Analyst</div></div></div>
+          <div class="card person"><div class="avatar c2" aria-hidden="true">AA</div><div><div class="name">Adam Afyouni</div><div class="role">Research Intern</div></div></div>
+        </div>
+
+        <div class="group-label">Summer 2026 Interns</div>
+        <div class="grid grid-3">
+          <div class="card person"><div class="avatar c3" aria-hidden="true">YZ</div><div><div class="name">Yudan Zhang</div><div class="role">Summer Research Intern (CHIP)</div></div></div>
+          <div class="card person"><div class="avatar" aria-hidden="true">SH</div><div><div class="name">Sy Hwang</div><div class="role">Summer Research Intern (CHIP)</div></div></div>
+          <div class="card person"><div class="avatar c4" aria-hidden="true">TA</div><div><div class="name">Tanay Arora</div><div class="role">Summer Research Intern (RSI)</div></div></div>
+          <div class="card person"><div class="avatar c2" aria-hidden="true">SS</div><div><div class="name">Sowmya Sankaran</div><div class="role">Summer Research Intern (RSI)</div></div></div>
+        </div>
+
+        <div class="group-label">Alumni</div>
+        <ul class="alumni">
+          <li><strong>Jun Kim, MS</strong> <span class="role">&mdash; PhD student, UTHealth Houston DBMI</span></li>
+          <li><strong>Youssef Mokssit</strong> <span class="role">&mdash; Software Engineer</span></li>
+          <li><strong>Jose Francisco &ldquo;Paco&rdquo; Borromeo</strong> <span class="role">&mdash; Research Assistant</span></li>
+          <li><strong>Jordan Jomsky, MS</strong> <span class="role">&mdash; PhD student, USC</span></li>
+          <li><strong>Xinyi Zhao, MS</strong> <span class="role">&mdash; Data Scientist, Apple</span></li>
+          <li><strong>Ryu Sonoda, MS</strong> <span class="role">&mdash; Data Scientist, EY</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-title"><h2 id="projects-title">Current Projects</h2></div>
+        <div class="grid grid-2">
+          <div class="card card-accent">
+            <h3>RESCUE</h3>
+            <p>An NHGRI R01&ndash;funded project training machine-learning models on EHR data to identify patients who may benefit from exome/genome sequencing (ES/GS).</p>
+          </div>
+          <div class="card card-accent crimson">
+            <h3>Agentic AI for Clinical Genetics</h3>
+            <p>Designing and evaluating agentic architectures that go beyond simple chatbots to execute end-to-end clinical genetics and genomics workflows.</p>
+          </div>
+          <div class="card card-accent">
+            <h3>Multimodal Diagnosis</h3>
+            <p>In partnership with CHOP and Columbia, integrating genomic, facial-image, and clinical data to improve rare-disease diagnostics.</p>
+          </div>
+          <div class="card card-accent crimson">
+            <h3>eMERGE</h3>
+            <p>Studying polygenic risk scores and how to integrate them into the EHR to support clinical decision-making and improve outcomes.</p>
+          </div>
+          <div class="card card-accent">
+            <h3>PRICE</h3>
+            <p>Building a cost-efficient analysis framework for AI-enabled rare-disease diagnosis.</p>
+          </div>
+          <div class="card card-accent crimson">
+            <h3>Patient-Centered Medical AI</h3>
+            <p>Assessing the feasibility of translating hospital-trained models into patient-facing apps in collaboration with third-party partners.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section class="section section-alt" id="publications" aria-labelledby="pubs-title">
+      <div class="container narrow">
+        <div class="section-title"><h2 id="pubs-title">Selected Publications</h2></div>
+        <p class="section-sub">Lab members in <strong>bold</strong>. Full list on <a href="https://scholar.google.com/citations?user=0Vuoat4AAAAJ&amp;hl=en">Google Scholar</a> and in <a href="personal/cv.html#publications">Cong&rsquo;s CV</a>.</p>
+        <ol class="pubs">
+          <li>
+            <span class="authors"><strong>Mokssit Y, Ravi K, Nie M, Kim J, Liu C.</strong></span>
+            <a class="title" href="https://doi.org/10.1038/s41746-026-03348-0">FHIR-AgentEval: a modular sandbox for benchmarking clinical LLM agents with memory-augmented configurations.</a>
+            <span class="venue">npj Digital Medicine</span>, 2026.
+          </li>
+          <li>
+            <span class="authors"><strong>Liu C</strong>, Geltzeiler A, <strong>Afyouni A, Nie M, Ravi K</strong>, French C, Chung W.</span>
+            <a class="title" href="https://doi.org/10.64898/2026.06.24.26356357">RESCUE: an end-to-end multi-agent LLM system for proactive rare-disease patient screening in the EHR.</a>
+            <span class="venue">medRxiv</span>, 2026.
+          </li>
+          <li>
+            <span class="authors"><strong>Nie M</strong>, Chung W, Waxler J, Lee M, Weng C, Lewis R, Ahimaz P, Wang K, et al.</span>
+            <a class="title" href="https://doi.org/10.64898/2026.06.16.26355782">Hard to halt: automation bias in agent-driven sequencing prior authorization workflows.</a>
+            <span class="venue">medRxiv</span>, 2026.
+          </li>
+          <li>
+            <span class="authors"><strong>Nie M</strong>, Yao Y, <strong>Kim J, Liu C.</strong></span>
+            <a class="title" href="https://doi.org/10.1186/s12911-025-03277-0">PRICE: a personalized recursive intelligent cost effectiveness analysis framework for rare disease diagnosis.</a>
+            <span class="venue">BMC Medical Informatics and Decision Making</span>, 2025.
+          </li>
+          <li>
+            <span class="authors"><strong>Liu C</strong>, Crew KD, Morse J, Linder JE, et al.</span>
+            <a class="title" href="https://doi.org/10.1093/jamiaopen/ooaf113">Implementing integrated genomic risk assessments for breast cancer: lessons learned from the Electronic Medical Records and Genomics study.</a>
+            <span class="venue">JAMIA Open</span>, 2025.
+          </li>
+          <li>
+            <span class="authors"><strong>Liu C</strong>, Ta CN, DiMaria ES, Shelton RC, Natarajan K, Sengupta S, et al.</span>
+            <a class="title" href="https://doi.org/10.1038/s44401-025-00031-6">Achieving a rapid and continuous learning health system requires socio-technical harmonization of research and operational IT.</a>
+            <span class="venue">npj Health Systems</span>, 2025.
+          </li>
+          <li>
+            <span class="authors"><strong>Kim J</strong>, Wang K, Weng C, <strong>Liu C.</strong></span>
+            <a class="title" href="https://doi.org/10.1016/j.ajhg.2024.08.010">Assessing the utility of large language models for phenotype-driven gene prioritization in the diagnosis of rare genetic disease.</a>
+            <span class="venue">The American Journal of Human Genetics</span>, 2024.
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <div class="footer-logos">
+          <a class="hms-lockup" href="https://hms.harvard.edu/" aria-label="Harvard Medical School">
+            <img src="assets/img/harvard-shield.svg" alt="">
+            <span>Harvard<br>Medical School</span>
+          </a>
+          <a href="https://www.childrenshospital.org/" aria-label="Boston Children's Hospital">
+            <img class="bch-logo" src="assets/img/bch-logo-white.svg" alt="Boston Children's Hospital">
+          </a>
+        </div>
+      </div>
+      <div>
+        <strong style="color:#fff;">CliGenAILab</strong><br>
+        Division of Genetics and Genomics<br>
+        Boston Children's Hospital<br>
+        4 Blackfan Circle, Boston, MA 02115
+      </div>
+      <div>
+        <a href="personal/index.html">Cong Liu</a><br>
+        <a href="personal/cv.html">CV</a><br>
+        <a href="https://scholar.google.com/citations?user=0Vuoat4AAAAJ&amp;hl=en">Google Scholar</a><br>
+        <a href="https://github.com/stormliucong">GitHub</a>
+      </div>
+      <div class="footer-meta">&copy; 2026 CliGenAILab &middot; Boston Children's Hospital &amp; Harvard Medical School</div>
     </div>
-  </section>
-</div>
+  </footer>
+</body>
+</html>
